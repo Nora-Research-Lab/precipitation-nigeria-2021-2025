@@ -1,0 +1,272 @@
+{
+  "analysis_id": "94a5364dcd8449d18c82dd03ffe28ab8",
+  "generated_at": "2026-12-02T08:57:58+00:00",
+  "artifact_directory": "/opt/render/project/src/artifacts/94a5364dcd8449d18c82dd03ffe28ab8",
+  "files": [
+    {
+      "filename": "analysis_grid.geojson",
+      "type": "geojson",
+      "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+      "size_bytes": 100162,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/analysis_grid.geojson",
+      "metadata": {}
+    },
+    {
+      "filename": "analysis_result.json",
+      "type": "json",
+      "description": "Complete machine-readable analysis result including all statistics and artifact references.",
+      "size_bytes": 38146,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/analysis_result.json",
+      "metadata": {}
+    },
+    {
+      "filename": "analysis_statistics.json",
+      "type": "json",
+      "description": "All deterministic analytical results for this analysis, as computed by the engine.",
+      "size_bytes": 8871,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/analysis_statistics.json",
+      "metadata": {}
+    },
+    {
+      "filename": "chart_annual_trend.png",
+      "type": "chart",
+      "description": "Annual aggregation of the retrieved observations with inter-annual variability.",
+      "size_bytes": 50729,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/chart_annual_trend.png",
+      "metadata": {}
+    },
+    {
+      "filename": "chart_distribution.png",
+      "type": "chart",
+      "description": "Distribution of grid-cell mean values across the study area.",
+      "size_bytes": 44591,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/chart_distribution.png",
+      "metadata": {}
+    },
+    {
+      "filename": "chart_monthly_climatology.png",
+      "type": "chart",
+      "description": "Monthly climatology computed from the retrieved observations, with inter-annual variability.",
+      "size_bytes": 42313,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/chart_monthly_climatology.png",
+      "metadata": {}
+    },
+    {
+      "filename": "chart_timeseries.png",
+      "type": "chart",
+      "description": "Time series of precipitation for Nigeria with the least-squares trend.",
+      "size_bytes": 120489,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/chart_timeseries.png",
+      "metadata": {
+        "timestamps": 1733,
+        "units": "mm/day"
+      }
+    },
+    {
+      "filename": "derived_pixel_sample.csv",
+      "type": "csv",
+      "description": "Derived pixel table. Every derived value is traced to its source value through the documented transformation in the 'transformation' column.",
+      "size_bytes": 489536,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/derived_pixel_sample.csv",
+      "metadata": {
+        "transformation": "x*1.0"
+      }
+    },
+    {
+      "filename": "final_answer.json",
+      "type": "json",
+      "description": "Final structured analysis result, including the grounded answer and artifact references.",
+      "size_bytes": 46656,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/final_answer.json",
+      "metadata": {}
+    },
+    {
+      "filename": "grid_statistics.csv",
+      "type": "csv",
+      "description": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+      "size_bytes": 74373,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/grid_statistics.csv",
+      "metadata": {
+        "cell_value": "area mean",
+        "snapshots": [
+          "overall",
+          "period_end",
+          "period_start"
+        ]
+      }
+    },
+    {
+      "filename": "manifest.json",
+      "type": "json",
+      "description": "Complete artifact manifest for this analysis.",
+      "size_bytes": 10120,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/manifest.json",
+      "metadata": {}
+    },
+    {
+      "filename": "map_last_year.png",
+      "type": "map",
+      "description": "Map of precipitation (period_end) for Nigeria, built from the analysis grid.",
+      "size_bytes": 53159,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/map_last_year.png",
+      "metadata": {
+        "snapshot": "period_end",
+        "units": "mm/day",
+        "min": 0.8958,
+        "max": 8.2468
+      }
+    },
+    {
+      "filename": "map_mean.png",
+      "type": "map",
+      "description": "Map of precipitation (overall) for Nigeria, built from the analysis grid.",
+      "size_bytes": 53889,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/map_mean.png",
+      "metadata": {
+        "snapshot": "overall",
+        "units": "mm/day",
+        "min": 1.005,
+        "max": 8.3943
+      }
+    },
+    {
+      "filename": "map_study_area.png",
+      "type": "map",
+      "description": "Locator map of the study area boundary and analysis grid for Nigeria.",
+      "size_bytes": 60929,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/map_study_area.png",
+      "metadata": {
+        "region": "Nigeria",
+        "grid_cells": 120
+      }
+    },
+    {
+      "filename": "original_pixel_sample.csv",
+      "type": "csv",
+      "description": "Original source measurements for sampled pixels: 'dn' is the value exactly as delivered by the product, 'value' is the documented scale-factor conversion. This is a bounded sample, not the complete raster.",
+      "size_bytes": 437419,
+      "data_class": "original",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/original_pixel_sample.csv",
+      "metadata": {
+        "sampled": true,
+        "complete": false,
+        "sample_size": 2171,
+        "documentation": {
+          "requested": true,
+          "requested_count": 25000,
+          "target_count": 2276,
+          "reduced_for_extent": true,
+          "returned": 2171,
+          "method": "Earth Engine Image.sample, fixed seed 42, applied to the masked temporal mean",
+          "complete": false,
+          "documentation": "A pixel sample is not the full raster. It is a bounded random sample of valid pixels provided for transparency and integrity checking; the full raster is exported separately."
+        }
+      }
+    },
+    {
+      "filename": "raster_composite.tif",
+      "type": "geotiff",
+      "description": "Georeferenced GeoTIFF of precipitation (CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations)) for Nigeria: per-pixel mean over 2021-01-01 to 2025-09-30 at the native 5566 m resolution. This is a derived composite, not a single original acquisition.",
+      "size_bytes": 150963,
+      "data_class": "derived",
+      "media_type": "image/tiff",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/raster_composite.tif",
+      "metadata": {
+        "dataset_id": "UCSB-CHG/CHIRPS/DAILY",
+        "band": "precipitation",
+        "units": "mm/day",
+        "scale_factor": 1.0,
+        "offset": 0.0,
+        "native_resolution_m": 5566.0,
+        "crs": "EPSG:4326",
+        "temporal_statistic": "mean",
+        "period": "2021-01-01..2025-09-30",
+        "complete": true,
+        "georeferenced": true,
+        "derivation": "Per-pixel mean of the quality-masked precipitation observations between 2021-01-01 and 2025-09-30. Pixel values are already converted to mm/day using scale=1.0 and offset=0.0; the source DNs are not stored in this raster.",
+        "resolution_preserved": true,
+        "clipped_to_study_area": true,
+        "width": 241,
+        "height": 193,
+        "transform": [
+          0.050000228714092564,
+          0.0,
+          2.6500121218469057,
+          0.0,
+          -0.050000228714092564,
+          13.900063582517733
+        ],
+        "bounds": [
+          2.6500121218469057,
+          4.2500194406978675,
+          14.700067241943215,
+          13.900063582517733
+        ],
+        "pixel_size_native": [
+          0.050000228714092564,
+          0.050000228714092564
+        ],
+        "dtype": "float32",
+        "nodata": null,
+        "nodata_is_nan": true
+      }
+    },
+    {
+      "filename": "study_area.geojson",
+      "type": "geojson",
+      "description": "Study-area boundary used for Nigeria (declared offline gazetteer bounding box (not an administrative boundary)).",
+      "size_bytes": 897,
+      "data_class": "original",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/study_area.geojson",
+      "metadata": {}
+    },
+    {
+      "filename": "timeseries.csv",
+      "type": "csv",
+      "description": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+      "size_bytes": 306148,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/timeseries.csv",
+      "metadata": {
+        "rows": 1733,
+        "complete": true
+      }
+    }
+  ],
+  "counts": {
+    "total": 18,
+    "original": 2,
+    "derived": 16
+  }
+}

@@ -1,0 +1,2166 @@
+{
+  "title": "Precipitation in Nigeria from 2021-2025",
+  "conversationId": "conv-1796201740858-j3iaq",
+  "createdAt": "2026-12-02T08:55:40.858Z",
+  "updatedAt": "2026-12-02T08:57:58.636Z",
+  "exportedAt": "2026-12-02T08:59:53.185Z",
+  "turns": [
+    {
+      "id": "turn-1796201740852-7ild",
+      "kind": "analysis",
+      "query": "The amount of rainfall that has fallen in Nigeria only this year compared to the last 5 years.",
+      "createdAt": "2026-12-02T08:55:40.856Z",
+      "submissionOptions": {
+        "studyAreaMode": "location",
+        "startDate": "2021-01-01",
+        "endDate": "2026-12-31",
+        "outputs": [
+          "maps",
+          "charts",
+          "csv",
+          "statistics"
+        ],
+        "datasetKey": "chirps_precip_daily",
+        "band": "precipitation",
+        "qualityLevel": "moderate",
+        "studyAreaDisplayLabel": "Nigeria",
+        "location": {
+          "name": null,
+          "country": "Nigeria",
+          "admin_level": null,
+          "region_id": null
+        }
+      },
+      "assistantReply": "Calculate total precipitation for Nigeria for 2026 and compare to annual totals for 2021-2025.",
+      "error": {
+        "message": "request: Value error, A study area is required: supply 'location', 'bounding_box', 'polygon' or 'coordinates'.",
+        "endpoint": "https://lumens-9vsn.onrender.com/api/v1/analyses",
+        "statusCode": 422,
+        "errorCode": "validation_error",
+        "isNetworkError": false,
+        "validationErrors": [
+          {
+            "loc": "request",
+            "msg": "Value error, A study area is required: supply 'location', 'bounding_box', 'polygon' or 'coordinates'."
+          }
+        ],
+        "timestamp": "2026-12-02T08:55:44.291Z"
+      }
+    },
+    {
+      "id": "turn-1796201764132-scym",
+      "kind": "chat",
+      "query": "The amount of rainfall that has fallen in Nigeria only this year compared to the last 5 years, can you list the datasets available so we can start the research.",
+      "createdAt": "2026-12-02T08:56:04.132Z",
+      "submissionOptions": {
+        "outputs": [
+          "maps",
+          "charts",
+          "csv",
+          "statistics"
+        ],
+        "studyAreaMode": "location",
+        "location": {
+          "name": "Rainfall That Has Fallen in Nigeria Only This Year",
+          "country": null,
+          "admin_level": null,
+          "region_id": null
+        },
+        "hasManualOverrides": false
+      },
+      "assistantReply": "Below are the precipitation‑focused Earth‑observation datasets that are currently available in the Lumens catalog and that can be used to quantify how much rain has fallen over Nigeria this year (2026) versus the previous five calendar years (2021 – 2025).\n\n| Dataset Key | Full Name (Provider) | Spatial Resolution | Temporal Cadence | Variable(s) | Typical Units | Date Range (available) | Strengths / Typical Use |\n|------------|----------------------|-------------------|------------------|-------------|---------------|------------------------|------------------------|\n| **imerg_precip_monthly** | **GPM IMERG Final Precipitation L3 Monthly 0.1° (V07)** – NASA GES DISC | ~0.1° ≈ 11 km (≈ 0.1° grid) | **Monthly** (mean rate) – can be aggregated to monthly or annual totals | `precipitation_rate`, `precipitation_accumulation` | mm hr⁻¹ (rate) – multiply by the number of hours in the month to get monthly accumulation | 2000‑06‑01 → 2025‑05‑31 (latest full month) | • Global, consistent satellite‑gauge blend.<br>• Good for regional‐scale climate statistics and trend analysis.<br>• Provides a “precipitationQualityIndex” auxiliary band for quality awareness. |\n| **chirps_precip_daily** | **CHIRPS Daily Precipitation** – UC Santa Barbara Climate Hazards Center | ~0.05° ≈ 5.6 km (0.05° grid) | **Daily** (point estimate) – can be summed to monthly or annual totals | `precipitation_rate`, `precipitation_accumulation` | mm day⁻¹ (rate) – sum across days for accumulation | 1981‑01‑01 → 2025‑09‑30 (most recent daily) | • Long historical record (1980s‑present).<br>• Higher spatial resolution than IMERG.<br>• Land‑only product (ocean pixels masked) – fine for a country‑level analysis. |\n\n### Which dataset is best for the “this‑year vs. last‑5‑years” query?\n\n| Consideration | **IMERG (monthly)** | **CHIRPS (daily)** |\n|----------------|-------------------|-------------------|\n| **Temporal coverage for 2026** | The current catalog ends at 2025‑05‑31, so 2026 data are **not yet in the live archive**. (If you have a later update or a private feed, you could use it, but the public catalog stops in mid‑2025.) | The CHIRPS daily archive also stops at 2025‑09‑30, so 2026 is likewise unavailable in the public dataset. |\n| **Spatial resolution** | Coarser (≈ 11 km) – sufficient for national‑scale totals. | Finer (≈ 5 km) – gives a slightly more detailed spatial pattern, but the difference is minimal for a country‑wide sum. |\n| **Ease of aggregation** | Already monthly; you can directly request *annual aggregation* (sum of monthly accumulations). | Daily values need to be summed to monthly/annual totals, which adds a small computational step. |\n| **Data quality notes** | Quality index available; gauge deserts can affect arid zones (northern Nigeria). | Infrared‑satellite blend; daily values may be smoothed, but the product is widely used for drought monitoring in Africa. |\n\n### Bottom line\n\nBoth datasets can provide the annual precipitation totals you need, but **neither currently contains any observations for the calendar year 2026** (the year you asked about). If you are interested in:\n\n* **Historical comparison** (2021‑2025) – we can compute the annual totals for each of those five years right away.\n* **Forecast or provisional 2026 totals** – you would need a real‑time or near‑real‑time product (e.g., GPM IMERG “Near‑Real‑Time” or a national meteorological service). Those are not part of the static Lumens catalog at the moment, but we could integrate an external API if you have access.\n\nPlease let me know how you’d like to proceed:\n\n1. **Run the analysis for 2021‑2025** using either IMERG (monthly) or CHIRPS (daily) and give you the summed annual precipitation for Nigeria.  \n2. **Add a provisional 2026 estimate** using the most recent partial month available (e.g., up to May 2025 for IMERG or September 2025 for CHIRPS) and note the limitation.  \n3. **Explore another real‑time dataset** (if you have a specific source in mind).  \n\nJust tell me which option you prefer, and we’ll kick off the appropriate Earth‑observation run."
+    },
+    {
+      "id": "turn-1796201791938-dv7h",
+      "kind": "analysis",
+      "query": "Run the analysis for 2021‑2025.",
+      "createdAt": "2026-12-02T08:56:31.939Z",
+      "submissionOptions": {
+        "studyAreaMode": "location",
+        "startDate": "2021-01-01",
+        "endDate": "2025-12-31",
+        "outputs": [
+          "maps",
+          "charts",
+          "csv",
+          "statistics"
+        ],
+        "datasetKey": "chirps_precip_daily",
+        "band": "precipitation",
+        "qualityLevel": "moderate",
+        "studyAreaDisplayLabel": "Nigeria",
+        "location": {
+          "name": "Nigeria",
+          "country": "Nigeria",
+          "admin_level": null,
+          "region_id": null
+        }
+      },
+      "assistantReply": "Calculate total annual precipitation for Nigeria for each year 2021-2025 using the IMERG monthly precipitation dataset.",
+      "analysisId": "94a5364dcd8449d18c82dd03ffe28ab8",
+      "provenance": "earth_engine",
+      "result": {
+        "analysisId": "94a5364dcd8449d18c82dd03ffe28ab8",
+        "status": "completed",
+        "title": "Follow-up to \"The amount of rainfall that has fallen in Nigeria only thi",
+        "query": "Follow-up to \"The amount of rainfall that has fallen in Nigeria only this year compared to the last 5 years, can you list the datasets available so we can start the research.\": What is the total annual precipitation (in mm) that fell over Nigeria for each year from 2021 through 2025?",
+        "summary": "I analysed CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations) (band precipitation, mm/day) for Nigeria over 2021-01-01 to 2025-09-30, using the daily record at 5566 m native resolution and no product quality band available for filtering. 1733 valid observation timestamps were retrieved and 116 of 120 analysis grid cells contained valid data.\n\nThe area-mean value over the study area is 3.53 mm/day (median 2.41 mm/day), ranging from 0.00 mm/day to 23.37 mm/day across observations, with a standard deviation of 3.75 mm/day. The 95% confidence interval of the mean is 3.36 mm/day to 3.71 mm/day.\n\nLand-cover change could not be quantified: chirps_precip_daily is a continuous variable, so class change does not apply.",
+        "keyFindings": [
+          "Area-mean value over the study area (Nigeria): 3.534 mm/day"
+        ],
+        "keyFindingItems": [
+          {
+            "finding": "Area-mean value over the study area",
+            "value": 3.534,
+            "units": "mm/day",
+            "location": "Nigeria",
+            "evidence": "statistics.temporal.mean (area mean of the quality-masked time series)"
+          }
+        ],
+        "measurements": [
+          {
+            "label": "Area-mean value over the study area",
+            "value": 3.534,
+            "unit": "mm/day",
+            "context": "Nigeria"
+          },
+          {
+            "label": "Temporal Area Mean",
+            "value": 3.5337,
+            "unit": "mm/day",
+            "uncertainty": "95% CI: 3.3574–3.7101",
+            "context": "1733 timestamps"
+          },
+          {
+            "label": "Temporal Min / Max",
+            "value": "0 – 23.3693",
+            "unit": "mm/day",
+            "context": "2021-01-01 to 2025-09-29"
+          },
+          {
+            "label": "Spatial Grid Mean",
+            "value": 3.6013,
+            "unit": "mm/day",
+            "context": "116 grid cells"
+          }
+        ],
+        "geographicalObservations": [
+          {
+            "region": "Nigeria",
+            "observation": "Study area covering 1410563.975 km² (declared offline gazetteer bounding box (not an administrative boundary)).",
+            "magnitude": "116 grid cells"
+          }
+        ],
+        "uncertaintyAndLimitations": [
+          "Infrared/satellite-station blend, so daily timing can be smoothed relative to gauge data.",
+          "Land-only product; ocean pixels are masked.",
+          "Daily values are point estimates on a 0.05 degree grid, not area integrals.",
+          "Requested end 2025-12-31 is beyond the dataset record; the analysis ends at 2025-09-30.",
+          "Grid-cell values are area means; they smooth sub-cell variability and cannot resolve features finer than the native resolution."
+        ],
+        "followUpSuggestions": [],
+        "maps": [
+          {
+            "id": "spatial-grid-map",
+            "title": "precipitation rate — Nigeria",
+            "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+            "dataset": "UCSB-CHG/CHIRPS/DAILY",
+            "datasetDisplayName": "CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations)",
+            "variable": "precipitation",
+            "units": "mm/day",
+            "observationPeriod": "2021-01-01 – 2025-12-31",
+            "spatialResolution": "5566 m",
+            "center": [
+              8.675,
+              9.08
+            ],
+            "zoom": 9,
+            "bounds": [
+              [
+                2.67,
+                4.27
+              ],
+              [
+                14.68,
+                13.89
+              ]
+            ],
+            "legend": {
+              "title": "precipitation",
+              "min": 1.005,
+              "max": 8.3943,
+              "unit": "mm/day",
+              "stops": [
+                {
+                  "color": "#2563eb"
+                },
+                {
+                  "color": "#16a34a"
+                },
+                {
+                  "color": "#eab308"
+                },
+                {
+                  "color": "#dc2626"
+                }
+              ]
+            },
+            "layers": [
+              {
+                "id": "analysis-grid",
+                "name": "Analysis Grid Cells",
+                "type": "choropleth",
+                "visible": true,
+                "opacity": 0.72,
+                "url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/analysis_grid.geojson",
+                "property": "mean",
+                "colorScale": [
+                  "#2563eb",
+                  "#16a34a",
+                  "#eab308",
+                  "#dc2626"
+                ]
+              },
+              {
+                "id": "study-area-boundary",
+                "name": "Study Area Boundary",
+                "type": "boundary",
+                "visible": true,
+                "opacity": 0.9,
+                "url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/study_area.geojson"
+              }
+            ]
+          }
+        ],
+        "charts": [
+          {
+            "id": "annual-aggregation",
+            "title": "Annual Aggregation",
+            "subtitle": "Yearly area-mean, minimum, and maximum across observed timestamps",
+            "type": "line",
+            "xKey": "year",
+            "xLabel": "Year",
+            "yLabel": "mm/day",
+            "unit": "mm/day",
+            "sourceDataset": "UCSB-CHG/CHIRPS/DAILY",
+            "observationPeriod": "2021-01-01 – 2025-12-31",
+            "series": [
+              {
+                "key": "mean",
+                "name": "Annual Mean",
+                "color": "#2563eb",
+                "unit": "mm/day"
+              },
+              {
+                "key": "max",
+                "name": "Maximum",
+                "color": "#dc2626",
+                "unit": "mm/day"
+              },
+              {
+                "key": "min",
+                "name": "Minimum",
+                "color": "#0f766e",
+                "unit": "mm/day"
+              }
+            ],
+            "data": [
+              {
+                "year": 2021,
+                "mean": 3.4911748808470535,
+                "max": 23.369306650616178,
+                "min": 0
+              },
+              {
+                "year": 2022,
+                "mean": 3.406845352476955,
+                "max": 17.52527249511647,
+                "min": 0
+              },
+              {
+                "year": 2023,
+                "mean": 3.581366793610186,
+                "max": 18.29943314594937,
+                "min": 0.00014802352118544328
+              },
+              {
+                "year": 2024,
+                "mean": 3.4387960465754666,
+                "max": 16.906381280398843,
+                "min": 0
+              },
+              {
+                "year": 2025,
+                "mean": 3.8248389872767214,
+                "max": 17.562722822332866,
+                "min": 0
+              }
+            ]
+          },
+          {
+            "id": "monthly-climatology",
+            "title": "Monthly Climatology",
+            "subtitle": "Seasonal cycle averaged across the observation period",
+            "type": "composed",
+            "xKey": "month_name",
+            "xLabel": "Month",
+            "yLabel": "mm/day",
+            "unit": "mm/day",
+            "sourceDataset": "UCSB-CHG/CHIRPS/DAILY",
+            "observationPeriod": "2021-01-01 – 2025-12-31",
+            "series": [
+              {
+                "key": "mean",
+                "name": "Monthly Mean",
+                "type": "line",
+                "color": "#2563eb",
+                "unit": "mm/day"
+              },
+              {
+                "key": "median",
+                "name": "Median",
+                "type": "line",
+                "color": "#0f766e",
+                "unit": "mm/day"
+              }
+            ],
+            "data": [
+              {
+                "month_name": "Jan",
+                "mean": 0.08620916565590825,
+                "median": 0.019813539363996054
+              },
+              {
+                "month_name": "Feb",
+                "mean": 0.17518602257484303,
+                "median": 0.05574602681528096
+              },
+              {
+                "month_name": "Mar",
+                "mean": 1.2661098736132554,
+                "median": 1.0202319878510118
+              },
+              {
+                "month_name": "Apr",
+                "mean": 2.2948148282019316,
+                "median": 2.0738848397272753
+              },
+              {
+                "month_name": "May",
+                "mean": 3.8514492516551795,
+                "median": 3.7025072990054047
+              },
+              {
+                "month_name": "Jun",
+                "mean": 5.647931924174871,
+                "median": 4.797558052279529
+              },
+              {
+                "month_name": "Jul",
+                "mean": 6.914355677322658,
+                "median": 6.727676013932174
+              },
+              {
+                "month_name": "Aug",
+                "mean": 7.60914994091395,
+                "median": 7.015957230102063
+              },
+              {
+                "month_name": "Sep",
+                "mean": 7.657455110653688,
+                "median": 7.09516060507718
+              },
+              {
+                "month_name": "Oct",
+                "mean": 4.836347852285049,
+                "median": 4.433725015419558
+              },
+              {
+                "month_name": "Nov",
+                "mean": 0.8097549810281739,
+                "median": 0.5434718979730333
+              },
+              {
+                "month_name": "Dec",
+                "mean": 0.09881114163889178,
+                "median": 0.024320558163005032
+              }
+            ]
+          },
+          {
+            "id": "spatial-distribution",
+            "title": "Spatial Value Distribution",
+            "subtitle": "Frequency distribution across analysis grid cells",
+            "type": "distribution",
+            "xKey": "bin",
+            "xLabel": "mm/day",
+            "yLabel": "Grid cells",
+            "unit": "cells",
+            "sourceDataset": "UCSB-CHG/CHIRPS/DAILY",
+            "observationPeriod": "2021-01-01 – 2025-12-31",
+            "series": [
+              {
+                "key": "count",
+                "name": "Grid Cell Count",
+                "color": "#2563eb",
+                "unit": "cells"
+              }
+            ],
+            "data": [
+              {
+                "bin": "1.005–1.6768",
+                "count": 9
+              },
+              {
+                "bin": "1.6768–2.3485",
+                "count": 14
+              },
+              {
+                "bin": "2.3485–3.0203",
+                "count": 23
+              },
+              {
+                "bin": "3.0203–3.692",
+                "count": 27
+              },
+              {
+                "bin": "3.692–4.3638",
+                "count": 13
+              },
+              {
+                "bin": "4.3638–5.0355",
+                "count": 12
+              },
+              {
+                "bin": "5.0355–5.7073",
+                "count": 7
+              },
+              {
+                "bin": "5.7073–6.3791",
+                "count": 4
+              },
+              {
+                "bin": "6.3791–7.0508",
+                "count": 2
+              },
+              {
+                "bin": "7.0508–7.7226",
+                "count": 4
+              },
+              {
+                "bin": "7.7226–8.3943",
+                "count": 1
+              }
+            ]
+          }
+        ],
+        "staticMaps": [
+          {
+            "filename": "map_study_area.png",
+            "type": "map",
+            "description": "Locator map of the study area boundary and analysis grid for Nigeria.",
+            "size_bytes": 60929,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/map_study_area.png",
+            "metadata": {
+              "region": "Nigeria",
+              "grid_cells": 120
+            }
+          },
+          {
+            "filename": "map_mean.png",
+            "type": "map",
+            "description": "Map of precipitation (overall) for Nigeria, built from the analysis grid.",
+            "size_bytes": 53889,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/map_mean.png",
+            "metadata": {
+              "snapshot": "overall",
+              "units": "mm/day",
+              "min": 1.005,
+              "max": 8.3943
+            }
+          },
+          {
+            "filename": "map_last_year.png",
+            "type": "map",
+            "description": "Map of precipitation (period_end) for Nigeria, built from the analysis grid.",
+            "size_bytes": 53159,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/map_last_year.png",
+            "metadata": {
+              "snapshot": "period_end",
+              "units": "mm/day",
+              "min": 0.8958,
+              "max": 8.2468
+            }
+          }
+        ],
+        "staticCharts": [
+          {
+            "filename": "chart_timeseries.png",
+            "type": "chart",
+            "description": "Time series of precipitation for Nigeria with the least-squares trend.",
+            "size_bytes": 120489,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/chart_timeseries.png",
+            "metadata": {
+              "timestamps": 1733,
+              "units": "mm/day"
+            }
+          },
+          {
+            "filename": "chart_monthly_climatology.png",
+            "type": "chart",
+            "description": "Monthly climatology computed from the retrieved observations, with inter-annual variability.",
+            "size_bytes": 42313,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/chart_monthly_climatology.png",
+            "metadata": {}
+          },
+          {
+            "filename": "chart_annual_trend.png",
+            "type": "chart",
+            "description": "Annual aggregation of the retrieved observations with inter-annual variability.",
+            "size_bytes": 50729,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/chart_annual_trend.png",
+            "metadata": {}
+          },
+          {
+            "filename": "chart_distribution.png",
+            "type": "chart",
+            "description": "Distribution of grid-cell mean values across the study area.",
+            "size_bytes": 44591,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/chart_distribution.png",
+            "metadata": {}
+          }
+        ],
+        "downloads": {
+          "csv": [
+            {
+              "filename": "original_pixel_sample.csv",
+              "type": "csv",
+              "description": "Original source measurements for sampled pixels: 'dn' is the value exactly as delivered by the product, 'value' is the documented scale-factor conversion. This is a bounded sample, not the complete raster.",
+              "size_bytes": 437419,
+              "data_class": "original",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/original_pixel_sample.csv",
+              "metadata": {
+                "sampled": true,
+                "complete": false,
+                "sample_size": 2171,
+                "documentation": {
+                  "requested": true,
+                  "requested_count": 25000,
+                  "target_count": 2276,
+                  "reduced_for_extent": true,
+                  "returned": 2171,
+                  "method": "Earth Engine Image.sample, fixed seed 42, applied to the masked temporal mean",
+                  "complete": false,
+                  "documentation": "A pixel sample is not the full raster. It is a bounded random sample of valid pixels provided for transparency and integrity checking; the full raster is exported separately."
+                }
+              }
+            },
+            {
+              "filename": "derived_pixel_sample.csv",
+              "type": "csv",
+              "description": "Derived pixel table. Every derived value is traced to its source value through the documented transformation in the 'transformation' column.",
+              "size_bytes": 489536,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/derived_pixel_sample.csv",
+              "metadata": {
+                "transformation": "x*1.0"
+              }
+            },
+            {
+              "filename": "timeseries.csv",
+              "type": "csv",
+              "description": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+              "size_bytes": 306148,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/timeseries.csv",
+              "metadata": {
+                "rows": 1733,
+                "complete": true
+              }
+            },
+            {
+              "filename": "grid_statistics.csv",
+              "type": "csv",
+              "description": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+              "size_bytes": 74373,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/grid_statistics.csv",
+              "metadata": {
+                "cell_value": "area mean",
+                "snapshots": [
+                  "overall",
+                  "period_end",
+                  "period_start"
+                ]
+              }
+            }
+          ],
+          "geotiff": [
+            {
+              "filename": "raster_composite.tif",
+              "type": "geotiff",
+              "description": "Georeferenced GeoTIFF of precipitation (CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations)) for Nigeria: per-pixel mean over 2021-01-01 to 2025-09-30 at the native 5566 m resolution. This is a derived composite, not a single original acquisition.",
+              "size_bytes": 150963,
+              "data_class": "derived",
+              "media_type": "image/tiff",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/raster_composite.tif",
+              "metadata": {
+                "dataset_id": "UCSB-CHG/CHIRPS/DAILY",
+                "band": "precipitation",
+                "units": "mm/day",
+                "scale_factor": 1,
+                "offset": 0,
+                "native_resolution_m": 5566,
+                "crs": "EPSG:4326",
+                "temporal_statistic": "mean",
+                "period": "2021-01-01..2025-09-30",
+                "complete": true,
+                "georeferenced": true,
+                "derivation": "Per-pixel mean of the quality-masked precipitation observations between 2021-01-01 and 2025-09-30. Pixel values are already converted to mm/day using scale=1.0 and offset=0.0; the source DNs are not stored in this raster.",
+                "resolution_preserved": true,
+                "clipped_to_study_area": true,
+                "width": 241,
+                "height": 193,
+                "transform": [
+                  0.050000228714092564,
+                  0,
+                  2.6500121218469057,
+                  0,
+                  -0.050000228714092564,
+                  13.900063582517733
+                ],
+                "bounds": [
+                  2.6500121218469057,
+                  4.2500194406978675,
+                  14.700067241943215,
+                  13.900063582517733
+                ],
+                "pixel_size_native": [
+                  0.050000228714092564,
+                  0.050000228714092564
+                ],
+                "dtype": "float32",
+                "nodata": null,
+                "nodata_is_nan": true
+              }
+            }
+          ],
+          "geojson": [
+            {
+              "filename": "analysis_grid.geojson",
+              "type": "geojson",
+              "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+              "size_bytes": 100162,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/analysis_grid.geojson",
+              "metadata": {}
+            },
+            {
+              "filename": "study_area.geojson",
+              "type": "geojson",
+              "description": "Study-area boundary used for Nigeria (declared offline gazetteer bounding box (not an administrative boundary)).",
+              "size_bytes": 897,
+              "data_class": "original",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/study_area.geojson",
+              "metadata": {}
+            }
+          ],
+          "json": [
+            {
+              "filename": "analysis_statistics.json",
+              "type": "json",
+              "description": "All deterministic analytical results for this analysis, as computed by the engine.",
+              "size_bytes": 8871,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/analysis_statistics.json",
+              "metadata": {}
+            }
+          ]
+        },
+        "artifactManifestUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/manifest.json",
+        "artifactManifest": {
+          "counts": {
+            "total": 18,
+            "original": 2,
+            "derived": 16
+          },
+          "files": [
+            {
+              "filename": "analysis_grid.geojson",
+              "type": "geojson",
+              "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+              "size_bytes": 100162,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/analysis_grid.geojson",
+              "metadata": {}
+            },
+            {
+              "filename": "analysis_result.json",
+              "type": "json",
+              "description": "Complete machine-readable analysis result including all statistics and artifact references.",
+              "size_bytes": 38146,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/analysis_result.json",
+              "metadata": {}
+            },
+            {
+              "filename": "analysis_statistics.json",
+              "type": "json",
+              "description": "All deterministic analytical results for this analysis, as computed by the engine.",
+              "size_bytes": 8871,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/analysis_statistics.json",
+              "metadata": {}
+            },
+            {
+              "filename": "chart_annual_trend.png",
+              "type": "chart",
+              "description": "Annual aggregation of the retrieved observations with inter-annual variability.",
+              "size_bytes": 50729,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/chart_annual_trend.png",
+              "metadata": {}
+            },
+            {
+              "filename": "chart_distribution.png",
+              "type": "chart",
+              "description": "Distribution of grid-cell mean values across the study area.",
+              "size_bytes": 44591,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/chart_distribution.png",
+              "metadata": {}
+            },
+            {
+              "filename": "chart_monthly_climatology.png",
+              "type": "chart",
+              "description": "Monthly climatology computed from the retrieved observations, with inter-annual variability.",
+              "size_bytes": 42313,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/chart_monthly_climatology.png",
+              "metadata": {}
+            },
+            {
+              "filename": "chart_timeseries.png",
+              "type": "chart",
+              "description": "Time series of precipitation for Nigeria with the least-squares trend.",
+              "size_bytes": 120489,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/chart_timeseries.png",
+              "metadata": {
+                "timestamps": 1733,
+                "units": "mm/day"
+              }
+            },
+            {
+              "filename": "derived_pixel_sample.csv",
+              "type": "csv",
+              "description": "Derived pixel table. Every derived value is traced to its source value through the documented transformation in the 'transformation' column.",
+              "size_bytes": 489536,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/derived_pixel_sample.csv",
+              "metadata": {
+                "transformation": "x*1.0"
+              }
+            },
+            {
+              "filename": "final_answer.json",
+              "type": "json",
+              "description": "Final structured analysis result, including the grounded answer and artifact references.",
+              "size_bytes": 46656,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/final_answer.json",
+              "metadata": {}
+            },
+            {
+              "filename": "grid_statistics.csv",
+              "type": "csv",
+              "description": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+              "size_bytes": 74373,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/grid_statistics.csv",
+              "metadata": {
+                "cell_value": "area mean",
+                "snapshots": [
+                  "overall",
+                  "period_end",
+                  "period_start"
+                ]
+              }
+            },
+            {
+              "filename": "manifest.json",
+              "type": "json",
+              "description": "Complete artifact manifest for this analysis.",
+              "size_bytes": 10530,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/manifest.json",
+              "metadata": {}
+            },
+            {
+              "filename": "map_last_year.png",
+              "type": "map",
+              "description": "Map of precipitation (period_end) for Nigeria, built from the analysis grid.",
+              "size_bytes": 53159,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/map_last_year.png",
+              "metadata": {
+                "snapshot": "period_end",
+                "units": "mm/day",
+                "min": 0.8958,
+                "max": 8.2468
+              }
+            },
+            {
+              "filename": "map_mean.png",
+              "type": "map",
+              "description": "Map of precipitation (overall) for Nigeria, built from the analysis grid.",
+              "size_bytes": 53889,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/map_mean.png",
+              "metadata": {
+                "snapshot": "overall",
+                "units": "mm/day",
+                "min": 1.005,
+                "max": 8.3943
+              }
+            },
+            {
+              "filename": "map_study_area.png",
+              "type": "map",
+              "description": "Locator map of the study area boundary and analysis grid for Nigeria.",
+              "size_bytes": 60929,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/map_study_area.png",
+              "metadata": {
+                "region": "Nigeria",
+                "grid_cells": 120
+              }
+            },
+            {
+              "filename": "original_pixel_sample.csv",
+              "type": "csv",
+              "description": "Original source measurements for sampled pixels: 'dn' is the value exactly as delivered by the product, 'value' is the documented scale-factor conversion. This is a bounded sample, not the complete raster.",
+              "size_bytes": 437419,
+              "data_class": "original",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/original_pixel_sample.csv",
+              "metadata": {
+                "sampled": true,
+                "complete": false,
+                "sample_size": 2171,
+                "documentation": {
+                  "requested": true,
+                  "requested_count": 25000,
+                  "target_count": 2276,
+                  "reduced_for_extent": true,
+                  "returned": 2171,
+                  "method": "Earth Engine Image.sample, fixed seed 42, applied to the masked temporal mean",
+                  "complete": false,
+                  "documentation": "A pixel sample is not the full raster. It is a bounded random sample of valid pixels provided for transparency and integrity checking; the full raster is exported separately."
+                }
+              }
+            },
+            {
+              "filename": "raster_composite.tif",
+              "type": "geotiff",
+              "description": "Georeferenced GeoTIFF of precipitation (CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations)) for Nigeria: per-pixel mean over 2021-01-01 to 2025-09-30 at the native 5566 m resolution. This is a derived composite, not a single original acquisition.",
+              "size_bytes": 150963,
+              "data_class": "derived",
+              "media_type": "image/tiff",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/raster_composite.tif",
+              "metadata": {
+                "dataset_id": "UCSB-CHG/CHIRPS/DAILY",
+                "band": "precipitation",
+                "units": "mm/day",
+                "scale_factor": 1,
+                "offset": 0,
+                "native_resolution_m": 5566,
+                "crs": "EPSG:4326",
+                "temporal_statistic": "mean",
+                "period": "2021-01-01..2025-09-30",
+                "complete": true,
+                "georeferenced": true,
+                "derivation": "Per-pixel mean of the quality-masked precipitation observations between 2021-01-01 and 2025-09-30. Pixel values are already converted to mm/day using scale=1.0 and offset=0.0; the source DNs are not stored in this raster.",
+                "resolution_preserved": true,
+                "clipped_to_study_area": true,
+                "width": 241,
+                "height": 193,
+                "transform": [
+                  0.050000228714092564,
+                  0,
+                  2.6500121218469057,
+                  0,
+                  -0.050000228714092564,
+                  13.900063582517733
+                ],
+                "bounds": [
+                  2.6500121218469057,
+                  4.2500194406978675,
+                  14.700067241943215,
+                  13.900063582517733
+                ],
+                "pixel_size_native": [
+                  0.050000228714092564,
+                  0.050000228714092564
+                ],
+                "dtype": "float32",
+                "nodata": null,
+                "nodata_is_nan": true
+              }
+            },
+            {
+              "filename": "study_area.geojson",
+              "type": "geojson",
+              "description": "Study-area boundary used for Nigeria (declared offline gazetteer bounding box (not an administrative boundary)).",
+              "size_bytes": 897,
+              "data_class": "original",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/study_area.geojson",
+              "metadata": {}
+            },
+            {
+              "filename": "timeseries.csv",
+              "type": "csv",
+              "description": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+              "size_bytes": 306148,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/timeseries.csv",
+              "metadata": {
+                "rows": 1733,
+                "complete": true
+              }
+            }
+          ],
+          "generated_at": "2026-12-02T08:57:58+00:00"
+        },
+        "sourceDatasets": [
+          {
+            "id": "chirps_precip_daily",
+            "datasetKey": "chirps_precip_daily",
+            "name": "CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations)",
+            "displayName": "CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations)",
+            "identifier": "UCSB-CHG/CHIRPS/DAILY",
+            "band": "precipitation",
+            "units": "mm/day",
+            "provider": "UCSB Climate Hazards Center",
+            "citation": "Funk, C., et al. (2015). The climate hazards infrared precipitation with stations - a new environmental record for monitoring extremes. Scientific Data 2, 150066.",
+            "description": "Funk, C., et al. (2015). The climate hazards infrared precipitation with stations - a new environmental record for monitoring extremes. Scientific Data 2, 150066.",
+            "dateRange": "2021-01-01 – 2025-12-31",
+            "spatialResolution": "5566 m",
+            "nativeResolutionM": 5566,
+            "temporalResolution": "daily",
+            "accessedVia": "Google Earth Engine",
+            "provenance": "earth_engine"
+          }
+        ],
+        "tables": [
+          {
+            "id": "annual-stats-table",
+            "title": "Annual Summary Statistics",
+            "category": "derived",
+            "description": "Annual area-mean, median, dispersion, and observation counts.",
+            "datasetName": "CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations)",
+            "columns": [
+              {
+                "key": "year",
+                "label": "Year",
+                "type": "number"
+              },
+              {
+                "key": "mean",
+                "label": "Mean",
+                "unit": "mm/day",
+                "type": "number"
+              },
+              {
+                "key": "median",
+                "label": "Median",
+                "unit": "mm/day",
+                "type": "number"
+              },
+              {
+                "key": "min",
+                "label": "Min",
+                "unit": "mm/day",
+                "type": "number"
+              },
+              {
+                "key": "max",
+                "label": "Max",
+                "unit": "mm/day",
+                "type": "number"
+              },
+              {
+                "key": "std",
+                "label": "Std Dev",
+                "unit": "mm/day",
+                "type": "number"
+              },
+              {
+                "key": "count",
+                "label": "Observations",
+                "type": "number"
+              }
+            ],
+            "rows": [
+              {
+                "year": 2021,
+                "mean": 3.4911748808470535,
+                "median": 2.409117598291454,
+                "min": 0,
+                "max": 23.369306650616178,
+                "std": 3.7957596277230876,
+                "count": 365
+              },
+              {
+                "year": 2022,
+                "mean": 3.406845352476955,
+                "median": 2.232674957822194,
+                "min": 0,
+                "max": 17.52527249511647,
+                "std": 3.7365908746764394,
+                "count": 365
+              },
+              {
+                "year": 2023,
+                "mean": 3.581366793610186,
+                "median": 2.4738930424966044,
+                "min": 0.00014802352118544328,
+                "max": 18.29943314594937,
+                "std": 3.78150186700654,
+                "count": 365
+              },
+              {
+                "year": 2024,
+                "mean": 3.4387960465754666,
+                "median": 2.258128858081405,
+                "min": 0,
+                "max": 16.906381280398843,
+                "std": 3.6699841038391137,
+                "count": 366
+              },
+              {
+                "year": 2025,
+                "mean": 3.8248389872767214,
+                "median": 2.9103727990418244,
+                "min": 0,
+                "max": 17.562722822332866,
+                "std": 3.755264824012092,
+                "count": 272
+              }
+            ]
+          }
+        ],
+        "artifacts": [
+          {
+            "filename": "original_pixel_sample.csv",
+            "label": "Original source measurements for sampled pixels: 'dn' is the value exactly as delivered by the product, 'value' is the documented scale-factor conversion. This is a bounded sample, not the complete raster.",
+            "description": "Original source measurements for sampled pixels: 'dn' is the value exactly as delivered by the product, 'value' is the documented scale-factor conversion. This is a bounded sample, not the complete raster.",
+            "category": "source",
+            "dataClass": "original",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 437419,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/original_pixel_sample.csv",
+            "metadata": {
+              "sampled": true,
+              "complete": false,
+              "sample_size": 2171,
+              "documentation": {
+                "requested": true,
+                "requested_count": 25000,
+                "target_count": 2276,
+                "reduced_for_extent": true,
+                "returned": 2171,
+                "method": "Earth Engine Image.sample, fixed seed 42, applied to the masked temporal mean",
+                "complete": false,
+                "documentation": "A pixel sample is not the full raster. It is a bounded random sample of valid pixels provided for transparency and integrity checking; the full raster is exported separately."
+              }
+            }
+          },
+          {
+            "filename": "derived_pixel_sample.csv",
+            "label": "Derived pixel table. Every derived value is traced to its source value through the documented transformation in the 'transformation' column.",
+            "description": "Derived pixel table. Every derived value is traced to its source value through the documented transformation in the 'transformation' column.",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 489536,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/derived_pixel_sample.csv",
+            "metadata": {
+              "transformation": "x*1.0"
+            }
+          },
+          {
+            "filename": "timeseries.csv",
+            "label": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+            "description": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 306148,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/timeseries.csv",
+            "metadata": {
+              "rows": 1733,
+              "complete": true
+            }
+          },
+          {
+            "filename": "grid_statistics.csv",
+            "label": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+            "description": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 74373,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/grid_statistics.csv",
+            "metadata": {
+              "cell_value": "area mean",
+              "snapshots": [
+                "overall",
+                "period_end",
+                "period_start"
+              ]
+            }
+          },
+          {
+            "filename": "raster_composite.tif",
+            "label": "Georeferenced GeoTIFF of precipitation (CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations)) for Nigeria: per-pixel mean over 2021-01-01 to 2025-09-30 at the native 5566 m resolution. This is a derived composite, not a single original acquisition.",
+            "description": "Georeferenced GeoTIFF of precipitation (CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations)) for Nigeria: per-pixel mean over 2021-01-01 to 2025-09-30 at the native 5566 m resolution. This is a derived composite, not a single original acquisition.",
+            "category": "spatial",
+            "dataClass": "derived",
+            "group": "geotiff",
+            "format": "geotiff",
+            "sizeBytes": 150963,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/raster_composite.tif",
+            "metadata": {
+              "dataset_id": "UCSB-CHG/CHIRPS/DAILY",
+              "band": "precipitation",
+              "units": "mm/day",
+              "scale_factor": 1,
+              "offset": 0,
+              "native_resolution_m": 5566,
+              "crs": "EPSG:4326",
+              "temporal_statistic": "mean",
+              "period": "2021-01-01..2025-09-30",
+              "complete": true,
+              "georeferenced": true,
+              "derivation": "Per-pixel mean of the quality-masked precipitation observations between 2021-01-01 and 2025-09-30. Pixel values are already converted to mm/day using scale=1.0 and offset=0.0; the source DNs are not stored in this raster.",
+              "resolution_preserved": true,
+              "clipped_to_study_area": true,
+              "width": 241,
+              "height": 193,
+              "transform": [
+                0.050000228714092564,
+                0,
+                2.6500121218469057,
+                0,
+                -0.050000228714092564,
+                13.900063582517733
+              ],
+              "bounds": [
+                2.6500121218469057,
+                4.2500194406978675,
+                14.700067241943215,
+                13.900063582517733
+              ],
+              "pixel_size_native": [
+                0.050000228714092564,
+                0.050000228714092564
+              ],
+              "dtype": "float32",
+              "nodata": null,
+              "nodata_is_nan": true
+            }
+          },
+          {
+            "filename": "analysis_grid.geojson",
+            "label": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+            "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+            "category": "spatial",
+            "dataClass": "derived",
+            "group": "geojson",
+            "format": "geojson",
+            "sizeBytes": 100162,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/analysis_grid.geojson",
+            "metadata": {}
+          },
+          {
+            "filename": "study_area.geojson",
+            "label": "Study-area boundary used for Nigeria (declared offline gazetteer bounding box (not an administrative boundary)).",
+            "description": "Study-area boundary used for Nigeria (declared offline gazetteer bounding box (not an administrative boundary)).",
+            "category": "source",
+            "dataClass": "original",
+            "group": "geojson",
+            "format": "geojson",
+            "sizeBytes": 897,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/study_area.geojson",
+            "metadata": {}
+          },
+          {
+            "filename": "analysis_statistics.json",
+            "label": "All deterministic analytical results for this analysis, as computed by the engine.",
+            "description": "All deterministic analytical results for this analysis, as computed by the engine.",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "json",
+            "format": "json",
+            "sizeBytes": 8871,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/94a5364dcd8449d18c82dd03ffe28ab8/artifacts/analysis_statistics.json",
+            "metadata": {}
+          }
+        ],
+        "methodology": {
+          "datasetsSelected": [
+            {
+              "name": "CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations)",
+              "displayName": "CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations)",
+              "identifier": "UCSB-CHG/CHIRPS/DAILY",
+              "rationale": "Rule-based planner: the variable was identified from explicit terminology in the question, and the dataset was chosen from the registry preference list for that variable.",
+              "coverage": "2021-01-01 – 2025-12-31",
+              "resolution": "5566 m"
+            }
+          ],
+          "variablesAnalysed": [
+            {
+              "name": "precipitation rate",
+              "symbol": "precipitation",
+              "unit": "mm/day",
+              "description": "Daily precipitation."
+            }
+          ],
+          "processingSteps": [
+            {
+              "title": "Dataset selection from the verified registry (no LLM invention of dataset IDs or bands)."
+            },
+            {
+              "title": "Study-area resolution through administrative boundaries or user geometry."
+            },
+            {
+              "title": "Retrieval with dataset-specific quality masking at native resolution."
+            },
+            {
+              "title": "Preservation of source digital numbers alongside documented conversions."
+            },
+            {
+              "title": "Deterministic statistics, trend tests and spatial analysis in Python."
+            },
+            {
+              "title": "Map and chart rendering from the same computed results."
+            },
+            {
+              "title": "Language-model interpretation restricted to the computed numbers."
+            }
+          ],
+          "statisticalMethods": [
+            {
+              "name": "Quality Filtering (moderate)",
+              "explanation": "This product exposes no quality band in the Lumens registry."
+            },
+            {
+              "name": "Spatial Grid Aggregation",
+              "explanation": "area mean of valid pixels at the dataset's native resolution"
+            }
+          ],
+          "calculations": [
+            {
+              "formula": "mm_month = mm_day * days_in_month",
+              "description": "Values are mm/day."
+            }
+          ],
+          "assumptions": [],
+          "limitations": [
+            "Infrared/satellite-station blend, so daily timing can be smoothed relative to gauge data.",
+            "Land-only product; ocean pixels are masked.",
+            "Daily values are point estimates on a 0.05 degree grid, not area integrals.",
+            "Requested end 2025-12-31 is beyond the dataset record; the analysis ends at 2025-09-30.",
+            "Grid-cell values are area means; they smooth sub-cell variability and cannot resolve features finer than the native resolution."
+          ],
+          "rawSections": [
+            {
+              "key": "pipeline",
+              "title": "Execution Pipeline",
+              "content": [
+                "1. Dataset selection from the verified registry (no LLM invention of dataset IDs or bands).",
+                "2. Study-area resolution through administrative boundaries or user geometry.",
+                "3. Retrieval with dataset-specific quality masking at native resolution.",
+                "4. Preservation of source digital numbers alongside documented conversions.",
+                "5. Deterministic statistics, trend tests and spatial analysis in Python.",
+                "6. Map and chart rendering from the same computed results.",
+                "7. Language-model interpretation restricted to the computed numbers."
+              ]
+            },
+            {
+              "key": "dataset",
+              "title": "Dataset Specification",
+              "content": {
+                "key": "chirps_precip_daily",
+                "ee_dataset_id": "UCSB-CHG/CHIRPS/DAILY",
+                "name": "CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations)",
+                "provider": "UCSB Climate Hazards Center",
+                "citation": "Funk, C., et al. (2015). The climate hazards infrared precipitation with stations - a new environmental record for monitoring extremes. Scientific Data 2, 150066.",
+                "band": "precipitation",
+                "band_description": "Daily precipitation.",
+                "native_resolution_m": 5566,
+                "temporal_resolution": "daily"
+              }
+            },
+            {
+              "key": "conversion",
+              "title": "Unit & Scale Conversion",
+              "content": {
+                "raw_units": "mm/day",
+                "scale_factor": 1,
+                "offset": 0,
+                "formula": "mm_month = mm_day * days_in_month",
+                "note": "Values are mm/day.",
+                "applied": "Applied once in the engine before any statistic, and recorded with every derived value."
+              }
+            },
+            {
+              "key": "quality_control",
+              "title": "Quality Control & Filtering",
+              "content": {
+                "strictness": "moderate",
+                "applied": false,
+                "rules": [],
+                "note": "This product exposes no quality band in the Lumens registry."
+              }
+            },
+            {
+              "key": "spatial_processing",
+              "title": "Spatial Processing & Grid",
+              "content": {
+                "study_area": "Nigeria",
+                "boundary_source": "declared offline gazetteer bounding box (not an administrative boundary)",
+                "region_area_km2": 1410563.975,
+                "grid_cells": 120,
+                "grid_cells_with_data": 116,
+                "cell_values": "area mean of valid pixels at the dataset's native resolution",
+                "resampling": "none inside a cell; cells are aggregation units, not resampled rasters",
+                "resolution_preserved": true
+              }
+            },
+            {
+              "key": "temporal_processing",
+              "title": "Temporal Aggregation",
+              "content": {
+                "requested_period": [
+                  "2021-01-01",
+                  "2025-12-31"
+                ],
+                "used_period": [
+                  "2021-01-01",
+                  "2025-09-30"
+                ],
+                "timestamps_used": 1733,
+                "aggregation": "area mean per timestamp, then requested statistics",
+                "gap_handling": "missing timestamps are excluded, never interpolated or filled"
+              }
+            },
+            {
+              "key": "statistics",
+              "title": "Descriptive Statistics",
+              "content": {
+                "descriptive": "count, mean, median, standard deviation, min, max, percentiles, IQR",
+                "confidence_interval": "95% interval of the mean using the normal approximation"
+              }
+            },
+            {
+              "key": "trend",
+              "title": "Trend Analysis",
+              "content": {
+                "method": null,
+                "mann_kendall": "two-sided test with tie and lag-1 autocorrelation correction",
+                "seasonal_adjustment": "not applied; the record is annual or static-cadence",
+                "sens_slope": "median of pairwise slopes, per step and per year",
+                "linear_trend": "ordinary least squares against decimal year, reported for interpretability",
+                "change_point": "Pettitt test when at least 6 observations exist"
+              }
+            },
+            {
+              "key": "visualisation",
+              "title": "Visualisation & Cartography",
+              "content": {
+                "outputs": [
+                  "charts",
+                  "csv",
+                  "maps",
+                  "statistics"
+                ],
+                "map_basis": "the analysis grid computed by the engine, not a separate visualisation pipeline",
+                "chart_basis": "the same series and statistics returned in this payload"
+              }
+            },
+            {
+              "key": "comparison_regions",
+              "title": "Comparison Regions",
+              "content": 0
+            },
+            {
+              "key": "provenance",
+              "title": "Data Provenance",
+              "content": "earth_engine"
+            },
+            {
+              "key": "synthetic_data",
+              "title": "Synthetic Data Notice",
+              "content": false
+            },
+            {
+              "key": "interpretation",
+              "title": "Interpretation & Grounding",
+              "content": {
+                "source": "deterministic",
+                "methodology_summary": "CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations) (UCSB-CHG/CHIRPS/DAILY) band precipitation was retrieved from Google Earth Engine for Nigeria between 2021-01-01 and 2025-09-30. The product's documented scale factor (1.0) and offset (0.0) were applied once, before any statistic, and the source digital numbers were preserved alongside the converted values. Quality filtering used moderate rules (none). Spatial statistics are area means over a regular grid at the product's native resolution; no resampling, interpolation or gap filling was applied. Trends use Mann-Kendall with a tie and autocorrelation correction, Sen's slope, and an ordinary least squares slope for interpretation.",
+                "grounding_check": {
+                  "numbers_checked": 18,
+                  "unverified_numbers": [],
+                  "grounded": true,
+                  "allowed_display_offsets": [
+                    0
+                  ],
+                  "note": "Each number in the answer must equal a computed value, or a correct rounding of one at the precision stated in the answer, allowing only the documented display conversions. Values that merely happen to be close are reported as unverified."
+                },
+                "llm_used": false
+              }
+            }
+          ]
+        },
+        "statistics": {
+          "descriptive": {
+            "units": "mm/day",
+            "dataset": "chirps_precip_daily",
+            "band": "precipitation",
+            "temporal": {
+              "description": "Statistics over the area-mean time series (one value per observation timestamp).",
+              "count": 1733,
+              "mean": 3.5337,
+              "median": 2.4067,
+              "std": 3.7459,
+              "min": 0,
+              "max": 23.3693,
+              "range": 23.3693,
+              "p05": 0.0033,
+              "p25": 0.2626,
+              "p75": 5.6343,
+              "p95": 10.934,
+              "iqr": 5.3717,
+              "skewness": 1.2563,
+              "standard_error": 0.09,
+              "mean_ci95": [
+                3.3574,
+                3.7101
+              ],
+              "first_timestamp": "2021-01-01",
+              "last_timestamp": "2025-09-29",
+              "timestamps": 1733,
+              "total_pixels_observed": 76319587
+            },
+            "spatial": {
+              "description": "Statistics over the analysis grid: one mean value per grid cell for the overall period.",
+              "grid_cells_reported": 116,
+              "count": 116,
+              "mean": 3.6013,
+              "median": 3.4723,
+              "std": 1.5421,
+              "min": 1.005,
+              "max": 8.3943,
+              "range": 7.3893,
+              "p05": 1.5923,
+              "p25": 2.5141,
+              "p75": 4.4333,
+              "p95": 6.692,
+              "iqr": 1.9192,
+              "skewness": 0.8216,
+              "standard_error": 0.1432,
+              "mean_ci95": [
+                3.3207,
+                3.8819
+              ],
+              "cell_size_km": 108.341,
+              "coverage": {
+                "grid_cells_total": 120,
+                "grid_cells_with_valid_data": 116,
+                "fraction_with_valid_data": 0.9667,
+                "note": "Grid cells without valid data (cloud, quality flags, outside the product footprint) are excluded from statistics rather than filled."
+              }
+            },
+            "pixel_sample": {
+              "description": "Statistics over the sampled source pixels (not the full raster).",
+              "count": 2171,
+              "mean": 3.5298,
+              "median": 3.3753,
+              "std": 1.4501,
+              "min": 0.84,
+              "max": 9.2295,
+              "range": 8.3895,
+              "p05": 1.4974,
+              "p25": 2.5128,
+              "p75": 4.3184,
+              "p95": 6.4641,
+              "iqr": 1.8056,
+              "skewness": 0.7604,
+              "standard_error": 0.0311,
+              "sample_size": 2171
+            }
+          },
+          "trend": {
+            "available": false,
+            "not_requested": true,
+            "reason": "The analysis plan did not request 'trend' for this question."
+          },
+          "change": {
+            "available": false,
+            "not_requested": true,
+            "reason": "The analysis plan did not request 'change_detection' for this question."
+          },
+          "anomaly": {
+            "available": false,
+            "not_requested": true,
+            "reason": "The analysis plan did not request 'anomaly' for this question."
+          },
+          "ranking": {
+            "available": false,
+            "not_requested": true,
+            "reason": "The analysis plan did not request 'zonal_ranking' for this question."
+          },
+          "hotspot": {
+            "available": false,
+            "not_requested": true,
+            "reason": "The analysis plan did not request 'hotspot_ranking' for this question."
+          },
+          "distribution": {
+            "available": true,
+            "units": "mm/day",
+            "histogram": [
+              {
+                "bin_start": 1.005,
+                "bin_end": 1.6768,
+                "count": 9
+              },
+              {
+                "bin_start": 1.6768,
+                "bin_end": 2.3485,
+                "count": 14
+              },
+              {
+                "bin_start": 2.3485,
+                "bin_end": 3.0203,
+                "count": 23
+              },
+              {
+                "bin_start": 3.0203,
+                "bin_end": 3.692,
+                "count": 27
+              },
+              {
+                "bin_start": 3.692,
+                "bin_end": 4.3638,
+                "count": 13
+              },
+              {
+                "bin_start": 4.3638,
+                "bin_end": 5.0355,
+                "count": 12
+              },
+              {
+                "bin_start": 5.0355,
+                "bin_end": 5.7073,
+                "count": 7
+              },
+              {
+                "bin_start": 5.7073,
+                "bin_end": 6.3791,
+                "count": 4
+              },
+              {
+                "bin_start": 6.3791,
+                "bin_end": 7.0508,
+                "count": 2
+              },
+              {
+                "bin_start": 7.0508,
+                "bin_end": 7.7226,
+                "count": 4
+              },
+              {
+                "bin_start": 7.7226,
+                "bin_end": 8.3943,
+                "count": 1
+              }
+            ],
+            "statistics": {
+              "count": 116,
+              "mean": 3.6013,
+              "median": 3.4723,
+              "std": 1.5421,
+              "min": 1.005,
+              "max": 8.3943,
+              "range": 7.3893,
+              "p05": 1.5923,
+              "p25": 2.5141,
+              "p75": 4.4333,
+              "p95": 6.692,
+              "iqr": 1.9192,
+              "skewness": 0.8216,
+              "standard_error": 0.1432
+            }
+          },
+          "monthly_climatology": [
+            {
+              "month": 1,
+              "month_name": "January",
+              "mean": 0.08620916565590825,
+              "median": 0.019813539363996054,
+              "std": 0.14852699923389365,
+              "min": 0,
+              "max": 0.8055215987545601,
+              "count": 155
+            },
+            {
+              "month": 2,
+              "month_name": "February",
+              "mean": 0.17518602257484303,
+              "median": 0.05574602681528096,
+              "std": 0.3122205214649915,
+              "min": 0,
+              "max": 2.2995010868995807,
+              "count": 141
+            },
+            {
+              "month": 3,
+              "month_name": "March",
+              "mean": 1.2661098736132554,
+              "median": 1.0202319878510118,
+              "std": 1.0709743257685462,
+              "min": 0.00047698011029911436,
+              "max": 4.981962861980989,
+              "count": 155
+            },
+            {
+              "month": 4,
+              "month_name": "April",
+              "mean": 2.2948148282019316,
+              "median": 2.0738848397272753,
+              "std": 1.4278458485845416,
+              "min": 0.060668877742673294,
+              "max": 7.008668938710758,
+              "count": 150
+            },
+            {
+              "month": 5,
+              "month_name": "May",
+              "mean": 3.8514492516551795,
+              "median": 3.7025072990054047,
+              "std": 1.9582501916780457,
+              "min": 0.2626180247678875,
+              "max": 10.78339966370056,
+              "count": 155
+            },
+            {
+              "month": 6,
+              "month_name": "June",
+              "mean": 5.647931924174871,
+              "median": 4.797558052279529,
+              "std": 2.976941693359008,
+              "min": 0.7479169930354059,
+              "max": 14.502806670921373,
+              "count": 150
+            },
+            {
+              "month": 7,
+              "month_name": "July",
+              "mean": 6.914355677322658,
+              "median": 6.727676013932174,
+              "std": 3.233547313502117,
+              "min": 0.8559160265101954,
+              "max": 14.564328418823921,
+              "count": 155
+            },
+            {
+              "month": 8,
+              "month_name": "August",
+              "mean": 7.60914994091395,
+              "median": 7.015957230102063,
+              "std": 4.17528533591871,
+              "min": 0.8157188826691681,
+              "max": 19.855742166180054,
+              "count": 155
+            },
+            {
+              "month": 9,
+              "month_name": "September",
+              "mean": 7.657455110653688,
+              "median": 7.09516060507718,
+              "std": 3.6608486063928103,
+              "min": 0.3983396021113606,
+              "max": 23.369306650616178,
+              "count": 149
+            },
+            {
+              "month": 10,
+              "month_name": "October",
+              "mean": 4.836347852285049,
+              "median": 4.433725015419558,
+              "std": 2.787114877511287,
+              "min": 0.5656449674992295,
+              "max": 16.45206469295133,
+              "count": 124
+            },
+            {
+              "month": 11,
+              "month_name": "November",
+              "mean": 0.8097549810281739,
+              "median": 0.5434718979730333,
+              "std": 0.7558184298243847,
+              "min": 0.0000434295152031274,
+              "max": 3.1117996118316054,
+              "count": 120
+            },
+            {
+              "month": 12,
+              "month_name": "December",
+              "mean": 0.09881114163889178,
+              "median": 0.024320558163005032,
+              "std": 0.16713095397259356,
+              "min": 0,
+              "max": 0.8939368292346308,
+              "count": 124
+            }
+          ],
+          "annual_aggregation": [
+            {
+              "year": 2021,
+              "mean": 3.4911748808470535,
+              "median": 2.409117598291454,
+              "std": 3.7957596277230876,
+              "min": 0,
+              "max": 23.369306650616178,
+              "count": 365,
+              "months_observed": 12
+            },
+            {
+              "year": 2022,
+              "mean": 3.406845352476955,
+              "median": 2.232674957822194,
+              "std": 3.7365908746764394,
+              "min": 0,
+              "max": 17.52527249511647,
+              "count": 365,
+              "months_observed": 12
+            },
+            {
+              "year": 2023,
+              "mean": 3.581366793610186,
+              "median": 2.4738930424966044,
+              "std": 3.78150186700654,
+              "min": 0.00014802352118544328,
+              "max": 18.29943314594937,
+              "count": 365,
+              "months_observed": 12
+            },
+            {
+              "year": 2024,
+              "mean": 3.4387960465754666,
+              "median": 2.258128858081405,
+              "std": 3.6699841038391137,
+              "min": 0,
+              "max": 16.906381280398843,
+              "count": 366,
+              "months_observed": 12
+            },
+            {
+              "year": 2025,
+              "mean": 3.8248389872767214,
+              "median": 2.9103727990418244,
+              "std": 3.755264824012092,
+              "min": 0,
+              "max": 17.562722822332866,
+              "count": 272,
+              "months_observed": 9
+            }
+          ],
+          "monthly_precipitation_totals": [],
+          "class_composition": {
+            "available": false,
+            "reason": "chirps_precip_daily is a continuous variable, so class composition does not apply."
+          },
+          "class_change": {
+            "available": false,
+            "reason": "chirps_precip_daily is a continuous variable, so class change does not apply."
+          },
+          "regional_comparison": null,
+          "retrieval": {
+            "dataset_id": "UCSB-CHG/CHIRPS/DAILY",
+            "dataset_key": "chirps_precip_daily",
+            "band": "precipitation",
+            "units": "mm/day",
+            "requested_start": "2021-01-01",
+            "requested_end": "2025-12-31",
+            "used_start": "2021-01-01",
+            "used_end": "2025-09-30",
+            "date_notes": [
+              "Requested end 2025-12-31 is beyond the dataset record; the analysis ends at 2025-09-30."
+            ],
+            "native_scale_m": 5566,
+            "analysis_scale_m": 5566,
+            "tile_scale": 8,
+            "scale_factor": 1,
+            "offset": 0,
+            "value_conversion": "mm_month = mm_day * days_in_month",
+            "quality_level": "moderate",
+            "grid_cells": 120,
+            "region": {
+              "label": "Nigeria",
+              "source": "declared offline gazetteer bounding box (not an administrative boundary)",
+              "admin_level": 0,
+              "admin_name": "Nigeria",
+              "country": "Nigeria",
+              "area_km2": 1410563.975,
+              "bounds": {
+                "west": 2.67,
+                "south": 4.27,
+                "east": 14.68,
+                "north": 13.89
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      2.67,
+                      4.27
+                    ],
+                    [
+                      14.68,
+                      4.27
+                    ],
+                    [
+                      14.68,
+                      13.89
+                    ],
+                    [
+                      2.67,
+                      13.89
+                    ],
+                    [
+                      2.67,
+                      4.27
+                    ]
+                  ]
+                ]
+              },
+              "notes": []
+            },
+            "spatial_resolution_preserved": true,
+            "scenes_available": 1733,
+            "scenes_without_valid_pixels": 0,
+            "snapshots": {
+              "overall": {
+                "start": "2021-01-01",
+                "end": "2025-09-30"
+              },
+              "period_start": {
+                "start": "2021-01-01",
+                "end": "2021-12-31"
+              },
+              "period_end": {
+                "start": "2025-01-01",
+                "end": "2025-12-31"
+              }
+            },
+            "per_cell_trend": {
+              "available": false,
+              "reason": "per-cell trend for UCSB-CHG/CHIRPS/DAILY failed: EEException: ImageCollection.reduce: Need 2 bands for Reducer.linearFit, <ImageCollection> has 1."
+            },
+            "pixel_sample": {
+              "requested": true,
+              "requested_count": 25000,
+              "target_count": 2276,
+              "reduced_for_extent": true,
+              "returned": 2171,
+              "method": "Earth Engine Image.sample, fixed seed 42, applied to the masked temporal mean",
+              "complete": false,
+              "documentation": "A pixel sample is not the full raster. It is a bounded random sample of valid pixels provided for transparency and integrity checking; the full raster is exported separately."
+            },
+            "attempts": [
+              {
+                "quality_level": "moderate",
+                "timestamps": 1733
+              }
+            ],
+            "observations": {
+              "timestamps": 1733,
+              "grid_cells_with_data": 116,
+              "sampled_pixels": 2171,
+              "missing_timestamps": 0
+            },
+            "quality_detail": {
+              "strictness": "moderate",
+              "applied": false,
+              "rules": [],
+              "note": "This product exposes no quality band in the Lumens registry."
+            },
+            "notes": [
+              "Requested end 2025-12-31 is beyond the dataset record; the analysis ends at 2025-09-30."
+            ]
+          }
+        },
+        "trend": {
+          "available": false,
+          "reason": "The analysis plan did not request 'trend' for this question.",
+          "sampleCount": 1733
+        },
+        "provenance": "earth_engine",
+        "confidence": 0.75,
+        "grounding": {
+          "numbers_checked": 18,
+          "unverified_numbers": [],
+          "grounded": true,
+          "note": "Each number in the answer must equal a computed value, or a correct rounding of one at the precision stated in the answer, allowing only the documented display conversions. Values that merely happen to be close are reported as unverified."
+        },
+        "studyArea": {
+          "label": "Nigeria",
+          "source": "declared offline gazetteer bounding box (not an administrative boundary)",
+          "admin_name": "Nigeria",
+          "country": "Nigeria",
+          "area_km2": 1410563.975,
+          "bounds": {
+            "west": 2.67,
+            "south": 4.27,
+            "east": 14.68,
+            "north": 13.89
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  2.67,
+                  4.27
+                ],
+                [
+                  14.68,
+                  4.27
+                ],
+                [
+                  14.68,
+                  13.89
+                ],
+                [
+                  2.67,
+                  13.89
+                ],
+                [
+                  2.67,
+                  4.27
+                ]
+              ]
+            ]
+          }
+        },
+        "completedAt": "2026-12-02T08:57:58+00:00",
+        "agentIterations": 14,
+        "toolLog": [
+          {
+            "step": 1,
+            "tool": "resolve_region",
+            "parameters": {
+              "label": "Nigeria",
+              "source": "declared offline gazetteer bounding box (not an administrative boundary)",
+              "area_km2": 1410563.975
+            },
+            "ok": true
+          },
+          {
+            "step": 2,
+            "tool": "get_dataset_metadata",
+            "parameters": {
+              "dataset_key": "chirps_precip_daily"
+            },
+            "ok": true,
+            "detail": "CHIRPS Daily Precipitation (Climate Hazards Center Infrared Precipitation with Stations) (UCSB-CHG/CHIRPS/DAILY), band precipitation"
+          },
+          {
+            "step": 3,
+            "tool": "retrieve_dataset",
+            "parameters": {
+              "dataset_key": "chirps_precip_daily",
+              "band": "precipitation",
+              "start_date": "2021-01-01",
+              "end_date": "2025-09-30",
+              "quality_level": "moderate",
+              "grid_cells": 120
+            },
+            "ok": true,
+            "detail": "1733 valid timestamps retrieved"
+          },
+          {
+            "step": 4,
+            "tool": "export_source_observations",
+            "parameters": {
+              "files": [
+                "original_pixel_sample.csv",
+                "derived_pixel_sample.csv",
+                "timeseries.csv",
+                "grid_statistics.csv"
+              ]
+            },
+            "ok": true
+          },
+          {
+            "step": 5,
+            "tool": "calculate_statistics",
+            "parameters": {
+              "operation": "statistics"
+            },
+            "ok": true
+          },
+          {
+            "step": 6,
+            "tool": "generate_time_series",
+            "parameters": {
+              "operation": "annual_aggregation"
+            },
+            "ok": true
+          },
+          {
+            "step": 7,
+            "tool": "generate_map",
+            "parameters": {
+              "filename": "map_study_area.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 8,
+            "tool": "generate_map",
+            "parameters": {
+              "filename": "map_mean.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 9,
+            "tool": "generate_map",
+            "parameters": {
+              "filename": "map_last_year.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 10,
+            "tool": "generate_chart",
+            "parameters": {
+              "filename": "chart_timeseries.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 11,
+            "tool": "generate_chart",
+            "parameters": {
+              "filename": "chart_monthly_climatology.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 12,
+            "tool": "generate_chart",
+            "parameters": {
+              "filename": "chart_annual_trend.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 13,
+            "tool": "generate_chart",
+            "parameters": {
+              "filename": "chart_distribution.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 14,
+            "tool": "get_results",
+            "parameters": {
+              "sections": [
+                "distribution"
+              ]
+            },
+            "ok": true
+          }
+        ]
+      }
+    }
+  ],
+  "archiveManifest": {
+    "includedFiles": [
+      "charts/chart_annual_trend.png",
+      "charts/chart_distribution.png",
+      "charts/chart_monthly_climatology.png",
+      "charts/chart_timeseries.png",
+      "charts/series/annual-aggregation.csv",
+      "charts/series/monthly-climatology.csv",
+      "charts/series/spatial-value-distribution.csv",
+      "datasets/csv/derived_pixel_sample.csv",
+      "datasets/csv/grid_statistics.csv",
+      "datasets/csv/original_pixel_sample.csv",
+      "datasets/csv/timeseries.csv",
+      "datasets/geojson/analysis_grid.geojson",
+      "datasets/geojson/study_area.geojson",
+      "datasets/geotiff/raster_composite.tif",
+      "datasets/json/analysis_result.json",
+      "datasets/json/analysis_statistics.json",
+      "datasets/json/final_answer.json",
+      "datasets/json/manifest.json",
+      "datasets/manifest.json",
+      "datasets/tables/annual-summary-statistics.csv",
+      "maps/map_last_year.png",
+      "maps/map_mean.png",
+      "maps/map_study_area.png",
+      "precipitation-in-nigeria-from-2021-2025-research-report.pdf"
+    ],
+    "unavailableRemoteFiles": []
+  }
+}

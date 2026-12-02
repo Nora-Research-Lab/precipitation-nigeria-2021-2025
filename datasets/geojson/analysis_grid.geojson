@@ -1,0 +1,5003 @@
+{
+  "type": "FeatureCollection",
+  "name": "lumens_analysis_grid",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c002",
+        "mean": 8.3943,
+        "min": 1.63,
+        "max": 9.2191,
+        "stddev": 0.9671,
+        "pixel_count": 58,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 4.751,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              4.27
+            ],
+            [
+              5.6725,
+              4.27
+            ],
+            [
+              5.6725,
+              5.232
+            ],
+            [
+              4.671667,
+              5.232
+            ],
+            [
+              4.671667,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c003",
+        "mean": 7.6045,
+        "min": 6.1208,
+        "max": 9.5479,
+        "stddev": 0.6531,
+        "pixel_count": 381,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 4.751,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              4.27
+            ],
+            [
+              6.673333,
+              4.27
+            ],
+            [
+              6.673333,
+              5.232
+            ],
+            [
+              5.6725,
+              5.232
+            ],
+            [
+              5.6725,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c004",
+        "mean": 6.8949,
+        "min": 5.6445,
+        "max": 9.7697,
+        "stddev": 0.9171,
+        "pixel_count": 354,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 4.751,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              4.27
+            ],
+            [
+              7.674167,
+              4.27
+            ],
+            [
+              7.674167,
+              5.232
+            ],
+            [
+              6.673333,
+              5.232
+            ],
+            [
+              6.673333,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c005",
+        "mean": 7.3705,
+        "min": 5.94,
+        "max": 9.4778,
+        "stddev": 0.7466,
+        "pixel_count": 288,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 4.751,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              4.27
+            ],
+            [
+              8.675,
+              4.27
+            ],
+            [
+              8.675,
+              5.232
+            ],
+            [
+              7.674167,
+              5.232
+            ],
+            [
+              7.674167,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c006",
+        "mean": 7.5386,
+        "min": 6.1456,
+        "max": 9.0041,
+        "stddev": 0.6459,
+        "pixel_count": 392,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 4.751,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              4.27
+            ],
+            [
+              9.675833,
+              4.27
+            ],
+            [
+              9.675833,
+              5.232
+            ],
+            [
+              8.675,
+              5.232
+            ],
+            [
+              8.675,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c007",
+        "mean": 5.879,
+        "min": 4.0751,
+        "max": 7.1355,
+        "stddev": 0.7235,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 4.751,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              4.27
+            ],
+            [
+              10.676667,
+              4.27
+            ],
+            [
+              10.676667,
+              5.232
+            ],
+            [
+              9.675833,
+              5.232
+            ],
+            [
+              9.675833,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c008",
+        "mean": 4.2403,
+        "min": 3.4622,
+        "max": 5.7224,
+        "stddev": 0.4402,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 4.751,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              4.27
+            ],
+            [
+              11.6775,
+              4.27
+            ],
+            [
+              11.6775,
+              5.232
+            ],
+            [
+              10.676667,
+              5.232
+            ],
+            [
+              10.676667,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c009",
+        "mean": 3.9636,
+        "min": 3.5776,
+        "max": 4.7408,
+        "stddev": 0.2446,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 4.751,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              4.27
+            ],
+            [
+              12.678333,
+              4.27
+            ],
+            [
+              12.678333,
+              5.232
+            ],
+            [
+              11.6775,
+              5.232
+            ],
+            [
+              11.6775,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c010",
+        "mean": 3.8702,
+        "min": 3.6454,
+        "max": 4.1033,
+        "stddev": 0.0825,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 4.751,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              4.27
+            ],
+            [
+              13.679167,
+              4.27
+            ],
+            [
+              13.679167,
+              5.232
+            ],
+            [
+              12.678333,
+              5.232
+            ],
+            [
+              12.678333,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c011",
+        "mean": 4.0465,
+        "min": 3.7007,
+        "max": 4.4014,
+        "stddev": 0.1457,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 4.751,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              4.27
+            ],
+            [
+              14.68,
+              4.27
+            ],
+            [
+              14.68,
+              5.232
+            ],
+            [
+              13.679167,
+              5.232
+            ],
+            [
+              13.679167,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c002",
+        "mean": 6.332,
+        "min": 0.3367,
+        "max": 9.5039,
+        "stddev": 1.6687,
+        "pixel_count": 246,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 5.713,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              5.232
+            ],
+            [
+              5.6725,
+              5.232
+            ],
+            [
+              5.6725,
+              6.194
+            ],
+            [
+              4.671667,
+              6.194
+            ],
+            [
+              4.671667,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c003",
+        "mean": 6.0781,
+        "min": 3.9497,
+        "max": 8.1288,
+        "stddev": 0.7174,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 5.713,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              5.232
+            ],
+            [
+              6.673333,
+              5.232
+            ],
+            [
+              6.673333,
+              6.194
+            ],
+            [
+              5.6725,
+              6.194
+            ],
+            [
+              5.6725,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c004",
+        "mean": 5.6764,
+        "min": 3.9497,
+        "max": 6.8281,
+        "stddev": 0.4623,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 5.713,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              5.232
+            ],
+            [
+              7.674167,
+              5.232
+            ],
+            [
+              7.674167,
+              6.194
+            ],
+            [
+              6.673333,
+              6.194
+            ],
+            [
+              6.673333,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c005",
+        "mean": 6.3155,
+        "min": 4.7971,
+        "max": 7.888,
+        "stddev": 0.8346,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 5.713,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              5.232
+            ],
+            [
+              8.675,
+              5.232
+            ],
+            [
+              8.675,
+              6.194
+            ],
+            [
+              7.674167,
+              6.194
+            ],
+            [
+              7.674167,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c006",
+        "mean": 7.3722,
+        "min": 6.1954,
+        "max": 8.2308,
+        "stddev": 0.4464,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 5.713,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              5.232
+            ],
+            [
+              9.675833,
+              5.232
+            ],
+            [
+              9.675833,
+              6.194
+            ],
+            [
+              8.675,
+              6.194
+            ],
+            [
+              8.675,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c007",
+        "mean": 5.521,
+        "min": 4.0751,
+        "max": 6.8595,
+        "stddev": 0.6044,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 5.713,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              5.232
+            ],
+            [
+              10.676667,
+              5.232
+            ],
+            [
+              10.676667,
+              6.194
+            ],
+            [
+              9.675833,
+              6.194
+            ],
+            [
+              9.675833,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c008",
+        "mean": 5.2369,
+        "min": 4.3637,
+        "max": 5.7794,
+        "stddev": 0.298,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 5.713,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              5.232
+            ],
+            [
+              11.6775,
+              5.232
+            ],
+            [
+              11.6775,
+              6.194
+            ],
+            [
+              10.676667,
+              6.194
+            ],
+            [
+              10.676667,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c009",
+        "mean": 4.8592,
+        "min": 3.8696,
+        "max": 5.4744,
+        "stddev": 0.4299,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 5.713,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              5.232
+            ],
+            [
+              12.678333,
+              5.232
+            ],
+            [
+              12.678333,
+              6.194
+            ],
+            [
+              11.6775,
+              6.194
+            ],
+            [
+              11.6775,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c010",
+        "mean": 4.4469,
+        "min": 3.8685,
+        "max": 5.2796,
+        "stddev": 0.3407,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 5.713,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              5.232
+            ],
+            [
+              13.679167,
+              5.232
+            ],
+            [
+              13.679167,
+              6.194
+            ],
+            [
+              12.678333,
+              6.194
+            ],
+            [
+              12.678333,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c011",
+        "mean": 4.3525,
+        "min": 4.0279,
+        "max": 4.6996,
+        "stddev": 0.1057,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 5.713,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              5.232
+            ],
+            [
+              14.68,
+              5.232
+            ],
+            [
+              14.68,
+              6.194
+            ],
+            [
+              13.679167,
+              6.194
+            ],
+            [
+              13.679167,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c000",
+        "mean": 3.8828,
+        "min": 3.0508,
+        "max": 5.006,
+        "stddev": 0.44,
+        "pixel_count": 340,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 6.675,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              6.194
+            ],
+            [
+              3.670833,
+              6.194
+            ],
+            [
+              3.670833,
+              7.156
+            ],
+            [
+              2.67,
+              7.156
+            ],
+            [
+              2.67,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c001",
+        "mean": 4.8619,
+        "min": 3.8335,
+        "max": 5.9888,
+        "stddev": 0.427,
+        "pixel_count": 353,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 6.675,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              6.194
+            ],
+            [
+              4.671667,
+              6.194
+            ],
+            [
+              4.671667,
+              7.156
+            ],
+            [
+              3.670833,
+              7.156
+            ],
+            [
+              3.670833,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c002",
+        "mean": 5.2137,
+        "min": 3.7849,
+        "max": 6.5523,
+        "stddev": 0.5598,
+        "pixel_count": 440,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 6.675,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              6.194
+            ],
+            [
+              5.6725,
+              6.194
+            ],
+            [
+              5.6725,
+              7.156
+            ],
+            [
+              4.671667,
+              7.156
+            ],
+            [
+              4.671667,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c003",
+        "mean": 4.4779,
+        "min": 3.257,
+        "max": 5.7729,
+        "stddev": 0.4721,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 6.675,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              6.194
+            ],
+            [
+              6.673333,
+              6.194
+            ],
+            [
+              6.673333,
+              7.156
+            ],
+            [
+              5.6725,
+              7.156
+            ],
+            [
+              5.6725,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c004",
+        "mean": 4.2216,
+        "min": 3.2685,
+        "max": 5.3104,
+        "stddev": 0.4508,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 6.675,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              6.194
+            ],
+            [
+              7.674167,
+              6.194
+            ],
+            [
+              7.674167,
+              7.156
+            ],
+            [
+              6.673333,
+              7.156
+            ],
+            [
+              6.673333,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c005",
+        "mean": 4.4885,
+        "min": 3.4446,
+        "max": 6.1954,
+        "stddev": 0.6169,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 6.675,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              6.194
+            ],
+            [
+              8.675,
+              6.194
+            ],
+            [
+              8.675,
+              7.156
+            ],
+            [
+              7.674167,
+              7.156
+            ],
+            [
+              7.674167,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c006",
+        "mean": 5.2856,
+        "min": 3.5631,
+        "max": 6.9183,
+        "stddev": 0.9783,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 6.675,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              6.194
+            ],
+            [
+              9.675833,
+              6.194
+            ],
+            [
+              9.675833,
+              7.156
+            ],
+            [
+              8.675,
+              7.156
+            ],
+            [
+              8.675,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c007",
+        "mean": 6.6244,
+        "min": 4.8343,
+        "max": 7.3845,
+        "stddev": 0.4861,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 6.675,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              6.194
+            ],
+            [
+              10.676667,
+              6.194
+            ],
+            [
+              10.676667,
+              7.156
+            ],
+            [
+              9.675833,
+              7.156
+            ],
+            [
+              9.675833,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c008",
+        "mean": 5.5597,
+        "min": 4.7496,
+        "max": 6.6042,
+        "stddev": 0.3732,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 6.675,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              6.194
+            ],
+            [
+              11.6775,
+              6.194
+            ],
+            [
+              11.6775,
+              7.156
+            ],
+            [
+              10.676667,
+              7.156
+            ],
+            [
+              10.676667,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c009",
+        "mean": 5.032,
+        "min": 4.5578,
+        "max": 5.5249,
+        "stddev": 0.1981,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 6.675,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              6.194
+            ],
+            [
+              12.678333,
+              6.194
+            ],
+            [
+              12.678333,
+              7.156
+            ],
+            [
+              11.6775,
+              7.156
+            ],
+            [
+              11.6775,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c010",
+        "mean": 4.7696,
+        "min": 4.2849,
+        "max": 5.2853,
+        "stddev": 0.1788,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 6.675,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              6.194
+            ],
+            [
+              13.679167,
+              6.194
+            ],
+            [
+              13.679167,
+              7.156
+            ],
+            [
+              12.678333,
+              7.156
+            ],
+            [
+              12.678333,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c011",
+        "mean": 4.4957,
+        "min": 4.1292,
+        "max": 5.0537,
+        "stddev": 0.1827,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 6.675,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              6.194
+            ],
+            [
+              14.68,
+              6.194
+            ],
+            [
+              14.68,
+              7.156
+            ],
+            [
+              13.679167,
+              7.156
+            ],
+            [
+              13.679167,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c000",
+        "mean": 3.4946,
+        "min": 2.8264,
+        "max": 3.9646,
+        "stddev": 0.215,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 7.637,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              7.156
+            ],
+            [
+              3.670833,
+              7.156
+            ],
+            [
+              3.670833,
+              8.118
+            ],
+            [
+              2.67,
+              8.118
+            ],
+            [
+              2.67,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c001",
+        "mean": 4.0853,
+        "min": 3.3117,
+        "max": 4.847,
+        "stddev": 0.3629,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 7.637,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              7.156
+            ],
+            [
+              4.671667,
+              7.156
+            ],
+            [
+              4.671667,
+              8.118
+            ],
+            [
+              3.670833,
+              8.118
+            ],
+            [
+              3.670833,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c002",
+        "mean": 4.28,
+        "min": 3.6822,
+        "max": 4.7923,
+        "stddev": 0.2138,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 7.637,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              7.156
+            ],
+            [
+              5.6725,
+              7.156
+            ],
+            [
+              5.6725,
+              8.118
+            ],
+            [
+              4.671667,
+              8.118
+            ],
+            [
+              4.671667,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c003",
+        "mean": 3.8858,
+        "min": 3.1915,
+        "max": 4.4454,
+        "stddev": 0.2401,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 7.637,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              7.156
+            ],
+            [
+              6.673333,
+              7.156
+            ],
+            [
+              6.673333,
+              8.118
+            ],
+            [
+              5.6725,
+              8.118
+            ],
+            [
+              5.6725,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c004",
+        "mean": 3.6632,
+        "min": 3.1892,
+        "max": 4.0852,
+        "stddev": 0.2098,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 7.637,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              7.156
+            ],
+            [
+              7.674167,
+              7.156
+            ],
+            [
+              7.674167,
+              8.118
+            ],
+            [
+              6.673333,
+              8.118
+            ],
+            [
+              6.673333,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c005",
+        "mean": 3.4821,
+        "min": 3.2406,
+        "max": 3.8461,
+        "stddev": 0.1139,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 7.637,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              7.156
+            ],
+            [
+              8.675,
+              7.156
+            ],
+            [
+              8.675,
+              8.118
+            ],
+            [
+              7.674167,
+              8.118
+            ],
+            [
+              7.674167,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c006",
+        "mean": 3.5013,
+        "min": 2.7726,
+        "max": 4.8343,
+        "stddev": 0.3028,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 7.637,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              7.156
+            ],
+            [
+              9.675833,
+              7.156
+            ],
+            [
+              9.675833,
+              8.118
+            ],
+            [
+              8.675,
+              8.118
+            ],
+            [
+              8.675,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c007",
+        "mean": 4.4287,
+        "min": 2.7726,
+        "max": 6.1942,
+        "stddev": 0.8585,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 7.637,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              7.156
+            ],
+            [
+              10.676667,
+              7.156
+            ],
+            [
+              10.676667,
+              8.118
+            ],
+            [
+              9.675833,
+              8.118
+            ],
+            [
+              9.675833,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c008",
+        "mean": 5.2545,
+        "min": 3.8674,
+        "max": 6.7048,
+        "stddev": 0.6372,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 7.637,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              7.156
+            ],
+            [
+              11.6775,
+              7.156
+            ],
+            [
+              11.6775,
+              8.118
+            ],
+            [
+              10.676667,
+              8.118
+            ],
+            [
+              10.676667,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c009",
+        "mean": 4.9103,
+        "min": 3.7926,
+        "max": 6.0949,
+        "stddev": 0.5325,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 7.637,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              7.156
+            ],
+            [
+              12.678333,
+              7.156
+            ],
+            [
+              12.678333,
+              8.118
+            ],
+            [
+              11.6775,
+              8.118
+            ],
+            [
+              11.6775,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c010",
+        "mean": 4.6364,
+        "min": 3.9094,
+        "max": 5.1411,
+        "stddev": 0.2655,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 7.637,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              7.156
+            ],
+            [
+              13.679167,
+              7.156
+            ],
+            [
+              13.679167,
+              8.118
+            ],
+            [
+              12.678333,
+              8.118
+            ],
+            [
+              12.678333,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c011",
+        "mean": 4.6307,
+        "min": 3.8727,
+        "max": 5.2938,
+        "stddev": 0.3034,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 7.637,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              7.156
+            ],
+            [
+              14.68,
+              7.156
+            ],
+            [
+              14.68,
+              8.118
+            ],
+            [
+              13.679167,
+              8.118
+            ],
+            [
+              13.679167,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c000",
+        "mean": 3.5552,
+        "min": 3.2424,
+        "max": 3.9437,
+        "stddev": 0.145,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 8.599,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              8.118
+            ],
+            [
+              3.670833,
+              8.118
+            ],
+            [
+              3.670833,
+              9.08
+            ],
+            [
+              2.67,
+              9.08
+            ],
+            [
+              2.67,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c001",
+        "mean": 3.5319,
+        "min": 3.0427,
+        "max": 4.0946,
+        "stddev": 0.2071,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 8.599,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              8.118
+            ],
+            [
+              4.671667,
+              8.118
+            ],
+            [
+              4.671667,
+              9.08
+            ],
+            [
+              3.670833,
+              9.08
+            ],
+            [
+              3.670833,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c002",
+        "mean": 3.5854,
+        "min": 2.8467,
+        "max": 4.3257,
+        "stddev": 0.331,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 8.599,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              8.118
+            ],
+            [
+              5.6725,
+              8.118
+            ],
+            [
+              5.6725,
+              9.08
+            ],
+            [
+              4.671667,
+              9.08
+            ],
+            [
+              4.671667,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c003",
+        "mean": 3.2717,
+        "min": 2.7678,
+        "max": 3.9226,
+        "stddev": 0.2473,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 8.599,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              8.118
+            ],
+            [
+              6.673333,
+              8.118
+            ],
+            [
+              6.673333,
+              9.08
+            ],
+            [
+              5.6725,
+              9.08
+            ],
+            [
+              5.6725,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c004",
+        "mean": 3.4625,
+        "min": 3.1001,
+        "max": 4.102,
+        "stddev": 0.2032,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 8.599,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              8.118
+            ],
+            [
+              7.674167,
+              8.118
+            ],
+            [
+              7.674167,
+              9.08
+            ],
+            [
+              6.673333,
+              9.08
+            ],
+            [
+              6.673333,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c005",
+        "mean": 3.9414,
+        "min": 3.3179,
+        "max": 4.8802,
+        "stddev": 0.3535,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 8.599,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              8.118
+            ],
+            [
+              8.675,
+              8.118
+            ],
+            [
+              8.675,
+              9.08
+            ],
+            [
+              7.674167,
+              9.08
+            ],
+            [
+              7.674167,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c006",
+        "mean": 3.6245,
+        "min": 2.7208,
+        "max": 4.7009,
+        "stddev": 0.3579,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 8.599,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              8.118
+            ],
+            [
+              9.675833,
+              8.118
+            ],
+            [
+              9.675833,
+              9.08
+            ],
+            [
+              8.675,
+              9.08
+            ],
+            [
+              8.675,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c007",
+        "mean": 3.1875,
+        "min": 2.7208,
+        "max": 3.8674,
+        "stddev": 0.2065,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 8.599,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              8.118
+            ],
+            [
+              10.676667,
+              8.118
+            ],
+            [
+              10.676667,
+              9.08
+            ],
+            [
+              9.675833,
+              9.08
+            ],
+            [
+              9.675833,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c008",
+        "mean": 3.6687,
+        "min": 2.6939,
+        "max": 4.5222,
+        "stddev": 0.5002,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 8.599,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              8.118
+            ],
+            [
+              11.6775,
+              8.118
+            ],
+            [
+              11.6775,
+              9.08
+            ],
+            [
+              10.676667,
+              9.08
+            ],
+            [
+              10.676667,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c009",
+        "mean": 3.6499,
+        "min": 2.8885,
+        "max": 4.574,
+        "stddev": 0.3421,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 8.599,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              8.118
+            ],
+            [
+              12.678333,
+              8.118
+            ],
+            [
+              12.678333,
+              9.08
+            ],
+            [
+              11.6775,
+              9.08
+            ],
+            [
+              11.6775,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c010",
+        "mean": 3.5586,
+        "min": 2.6111,
+        "max": 4.8524,
+        "stddev": 0.4974,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 8.599,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              8.118
+            ],
+            [
+              13.679167,
+              8.118
+            ],
+            [
+              13.679167,
+              9.08
+            ],
+            [
+              12.678333,
+              9.08
+            ],
+            [
+              12.678333,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c011",
+        "mean": 3.2527,
+        "min": 2.5446,
+        "max": 4.3081,
+        "stddev": 0.4364,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 8.599,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              8.118
+            ],
+            [
+              14.68,
+              8.118
+            ],
+            [
+              14.68,
+              9.08
+            ],
+            [
+              13.679167,
+              9.08
+            ],
+            [
+              13.679167,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c000",
+        "mean": 3.4894,
+        "min": 3.1028,
+        "max": 4.0069,
+        "stddev": 0.1694,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 9.561,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              9.08
+            ],
+            [
+              3.670833,
+              9.08
+            ],
+            [
+              3.670833,
+              10.042
+            ],
+            [
+              2.67,
+              10.042
+            ],
+            [
+              2.67,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c001",
+        "mean": 3.3808,
+        "min": 2.9041,
+        "max": 3.9928,
+        "stddev": 0.214,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 9.561,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              9.08
+            ],
+            [
+              4.671667,
+              9.08
+            ],
+            [
+              4.671667,
+              10.042
+            ],
+            [
+              3.670833,
+              10.042
+            ],
+            [
+              3.670833,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c002",
+        "mean": 3.2664,
+        "min": 2.8467,
+        "max": 3.93,
+        "stddev": 0.1504,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 9.561,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              9.08
+            ],
+            [
+              5.6725,
+              9.08
+            ],
+            [
+              5.6725,
+              10.042
+            ],
+            [
+              4.671667,
+              10.042
+            ],
+            [
+              4.671667,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c003",
+        "mean": 3.1152,
+        "min": 2.7991,
+        "max": 3.4868,
+        "stddev": 0.142,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 9.561,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              9.08
+            ],
+            [
+              6.673333,
+              9.08
+            ],
+            [
+              6.673333,
+              10.042
+            ],
+            [
+              5.6725,
+              10.042
+            ],
+            [
+              5.6725,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c004",
+        "mean": 3.9185,
+        "min": 3.1611,
+        "max": 4.5002,
+        "stddev": 0.3079,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 9.561,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              9.08
+            ],
+            [
+              7.674167,
+              9.08
+            ],
+            [
+              7.674167,
+              10.042
+            ],
+            [
+              6.673333,
+              10.042
+            ],
+            [
+              6.673333,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c005",
+        "mean": 4.1235,
+        "min": 3.4605,
+        "max": 4.7096,
+        "stddev": 0.2845,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 9.561,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              9.08
+            ],
+            [
+              8.675,
+              9.08
+            ],
+            [
+              8.675,
+              10.042
+            ],
+            [
+              7.674167,
+              10.042
+            ],
+            [
+              7.674167,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c006",
+        "mean": 3.5223,
+        "min": 2.9021,
+        "max": 4.2487,
+        "stddev": 0.2322,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 9.561,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              9.08
+            ],
+            [
+              9.675833,
+              9.08
+            ],
+            [
+              9.675833,
+              10.042
+            ],
+            [
+              8.675,
+              10.042
+            ],
+            [
+              8.675,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c007",
+        "mean": 2.9931,
+        "min": 2.6336,
+        "max": 3.4055,
+        "stddev": 0.1827,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 9.561,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              9.08
+            ],
+            [
+              10.676667,
+              9.08
+            ],
+            [
+              10.676667,
+              10.042
+            ],
+            [
+              9.675833,
+              10.042
+            ],
+            [
+              9.675833,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c008",
+        "mean": 2.7264,
+        "min": 2.3628,
+        "max": 3.11,
+        "stddev": 0.136,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 9.561,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              9.08
+            ],
+            [
+              11.6775,
+              9.08
+            ],
+            [
+              11.6775,
+              10.042
+            ],
+            [
+              10.676667,
+              10.042
+            ],
+            [
+              10.676667,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c009",
+        "mean": 2.6478,
+        "min": 2.3115,
+        "max": 3.1738,
+        "stddev": 0.1804,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 9.561,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              9.08
+            ],
+            [
+              12.678333,
+              9.08
+            ],
+            [
+              12.678333,
+              10.042
+            ],
+            [
+              11.6775,
+              10.042
+            ],
+            [
+              11.6775,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c010",
+        "mean": 2.7979,
+        "min": 2.5544,
+        "max": 3.1738,
+        "stddev": 0.111,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 9.561,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              9.08
+            ],
+            [
+              13.679167,
+              9.08
+            ],
+            [
+              13.679167,
+              10.042
+            ],
+            [
+              12.678333,
+              10.042
+            ],
+            [
+              12.678333,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c011",
+        "mean": 2.6345,
+        "min": 2.2964,
+        "max": 3.0661,
+        "stddev": 0.1257,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 9.561,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              9.08
+            ],
+            [
+              14.68,
+              9.08
+            ],
+            [
+              14.68,
+              10.042
+            ],
+            [
+              13.679167,
+              10.042
+            ],
+            [
+              13.679167,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c000",
+        "mean": 3.2975,
+        "min": 2.9428,
+        "max": 3.7501,
+        "stddev": 0.1754,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 10.523,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              10.042
+            ],
+            [
+              3.670833,
+              10.042
+            ],
+            [
+              3.670833,
+              11.004
+            ],
+            [
+              2.67,
+              11.004
+            ],
+            [
+              2.67,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c001",
+        "mean": 3.2791,
+        "min": 2.7109,
+        "max": 3.9928,
+        "stddev": 0.2903,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 10.523,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              10.042
+            ],
+            [
+              4.671667,
+              10.042
+            ],
+            [
+              4.671667,
+              11.004
+            ],
+            [
+              3.670833,
+              11.004
+            ],
+            [
+              3.670833,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c002",
+        "mean": 3.2061,
+        "min": 2.7089,
+        "max": 3.5984,
+        "stddev": 0.1547,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 10.523,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              10.042
+            ],
+            [
+              5.6725,
+              10.042
+            ],
+            [
+              5.6725,
+              11.004
+            ],
+            [
+              4.671667,
+              11.004
+            ],
+            [
+              4.671667,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c003",
+        "mean": 3.3273,
+        "min": 2.9636,
+        "max": 3.6592,
+        "stddev": 0.127,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 10.523,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              10.042
+            ],
+            [
+              6.673333,
+              10.042
+            ],
+            [
+              6.673333,
+              11.004
+            ],
+            [
+              5.6725,
+              11.004
+            ],
+            [
+              5.6725,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c004",
+        "mean": 3.3891,
+        "min": 2.866,
+        "max": 4.2808,
+        "stddev": 0.2621,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 10.523,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              10.042
+            ],
+            [
+              7.674167,
+              10.042
+            ],
+            [
+              7.674167,
+              11.004
+            ],
+            [
+              6.673333,
+              11.004
+            ],
+            [
+              6.673333,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c005",
+        "mean": 3.6178,
+        "min": 2.8954,
+        "max": 4.2042,
+        "stddev": 0.2417,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 10.523,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              10.042
+            ],
+            [
+              8.675,
+              10.042
+            ],
+            [
+              8.675,
+              11.004
+            ],
+            [
+              7.674167,
+              11.004
+            ],
+            [
+              7.674167,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c006",
+        "mean": 3.6528,
+        "min": 3.0186,
+        "max": 4.2184,
+        "stddev": 0.2494,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 10.523,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              10.042
+            ],
+            [
+              9.675833,
+              10.042
+            ],
+            [
+              9.675833,
+              11.004
+            ],
+            [
+              8.675,
+              11.004
+            ],
+            [
+              8.675,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c007",
+        "mean": 2.907,
+        "min": 2.442,
+        "max": 3.5009,
+        "stddev": 0.2397,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 10.523,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              10.042
+            ],
+            [
+              10.676667,
+              10.042
+            ],
+            [
+              10.676667,
+              11.004
+            ],
+            [
+              9.675833,
+              11.004
+            ],
+            [
+              9.675833,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c008",
+        "mean": 2.5949,
+        "min": 2.2526,
+        "max": 2.9598,
+        "stddev": 0.1282,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 10.523,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              10.042
+            ],
+            [
+              11.6775,
+              10.042
+            ],
+            [
+              11.6775,
+              11.004
+            ],
+            [
+              10.676667,
+              11.004
+            ],
+            [
+              10.676667,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c009",
+        "mean": 2.8785,
+        "min": 2.3215,
+        "max": 3.3305,
+        "stddev": 0.2009,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 10.523,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              10.042
+            ],
+            [
+              12.678333,
+              10.042
+            ],
+            [
+              12.678333,
+              11.004
+            ],
+            [
+              11.6775,
+              11.004
+            ],
+            [
+              11.6775,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c010",
+        "mean": 2.8972,
+        "min": 2.5219,
+        "max": 3.3069,
+        "stddev": 0.1803,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 10.523,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              10.042
+            ],
+            [
+              13.679167,
+              10.042
+            ],
+            [
+              13.679167,
+              11.004
+            ],
+            [
+              12.678333,
+              11.004
+            ],
+            [
+              12.678333,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c011",
+        "mean": 2.5294,
+        "min": 2.1625,
+        "max": 3.0513,
+        "stddev": 0.2005,
+        "pixel_count": 441,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 10.523,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              10.042
+            ],
+            [
+              14.68,
+              10.042
+            ],
+            [
+              14.68,
+              11.004
+            ],
+            [
+              13.679167,
+              11.004
+            ],
+            [
+              13.679167,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c000",
+        "mean": 2.8143,
+        "min": 2.2175,
+        "max": 3.3843,
+        "stddev": 0.2352,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 11.485,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              11.004
+            ],
+            [
+              3.670833,
+              11.004
+            ],
+            [
+              3.670833,
+              11.966
+            ],
+            [
+              2.67,
+              11.966
+            ],
+            [
+              2.67,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c001",
+        "mean": 2.7314,
+        "min": 2.1475,
+        "max": 3.4332,
+        "stddev": 0.2672,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 11.485,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              11.004
+            ],
+            [
+              4.671667,
+              11.004
+            ],
+            [
+              4.671667,
+              11.966
+            ],
+            [
+              3.670833,
+              11.966
+            ],
+            [
+              3.670833,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c002",
+        "mean": 2.8319,
+        "min": 2.3325,
+        "max": 3.2863,
+        "stddev": 0.1991,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 11.485,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              11.004
+            ],
+            [
+              5.6725,
+              11.004
+            ],
+            [
+              5.6725,
+              11.966
+            ],
+            [
+              4.671667,
+              11.966
+            ],
+            [
+              4.671667,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c003",
+        "mean": 2.962,
+        "min": 2.5755,
+        "max": 3.4131,
+        "stddev": 0.1795,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 11.485,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              11.004
+            ],
+            [
+              6.673333,
+              11.004
+            ],
+            [
+              6.673333,
+              11.966
+            ],
+            [
+              5.6725,
+              11.966
+            ],
+            [
+              5.6725,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c004",
+        "mean": 2.8271,
+        "min": 2.4878,
+        "max": 3.1469,
+        "stddev": 0.1181,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 11.485,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              11.004
+            ],
+            [
+              7.674167,
+              11.004
+            ],
+            [
+              7.674167,
+              11.966
+            ],
+            [
+              6.673333,
+              11.966
+            ],
+            [
+              6.673333,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c005",
+        "mean": 2.858,
+        "min": 2.5364,
+        "max": 3.5185,
+        "stddev": 0.1597,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 11.485,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              11.004
+            ],
+            [
+              8.675,
+              11.004
+            ],
+            [
+              8.675,
+              11.966
+            ],
+            [
+              7.674167,
+              11.966
+            ],
+            [
+              7.674167,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c006",
+        "mean": 2.8081,
+        "min": 2.1183,
+        "max": 3.919,
+        "stddev": 0.3869,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 11.485,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              11.004
+            ],
+            [
+              9.675833,
+              11.004
+            ],
+            [
+              9.675833,
+              11.966
+            ],
+            [
+              8.675,
+              11.966
+            ],
+            [
+              8.675,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c007",
+        "mean": 2.4269,
+        "min": 1.8393,
+        "max": 3.2381,
+        "stddev": 0.2636,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 11.485,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              11.004
+            ],
+            [
+              10.676667,
+              11.004
+            ],
+            [
+              10.676667,
+              11.966
+            ],
+            [
+              9.675833,
+              11.966
+            ],
+            [
+              9.675833,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c008",
+        "mean": 2.2841,
+        "min": 1.8068,
+        "max": 2.5169,
+        "stddev": 0.1302,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 11.485,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              11.004
+            ],
+            [
+              11.6775,
+              11.004
+            ],
+            [
+              11.6775,
+              11.966
+            ],
+            [
+              10.676667,
+              11.966
+            ],
+            [
+              10.676667,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c009",
+        "mean": 2.4257,
+        "min": 2.057,
+        "max": 2.8144,
+        "stddev": 0.1665,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 11.485,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              11.004
+            ],
+            [
+              12.678333,
+              11.004
+            ],
+            [
+              12.678333,
+              11.966
+            ],
+            [
+              11.6775,
+              11.966
+            ],
+            [
+              11.6775,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c010",
+        "mean": 2.4093,
+        "min": 1.9312,
+        "max": 2.8999,
+        "stddev": 0.2726,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 11.485,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              11.004
+            ],
+            [
+              13.679167,
+              11.004
+            ],
+            [
+              13.679167,
+              11.966
+            ],
+            [
+              12.678333,
+              11.966
+            ],
+            [
+              12.678333,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c011",
+        "mean": 2.3103,
+        "min": 1.8613,
+        "max": 2.8797,
+        "stddev": 0.1854,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 11.485,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              11.004
+            ],
+            [
+              14.68,
+              11.004
+            ],
+            [
+              14.68,
+              11.966
+            ],
+            [
+              13.679167,
+              11.966
+            ],
+            [
+              13.679167,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c000",
+        "mean": 2.1415,
+        "min": 1.5505,
+        "max": 2.533,
+        "stddev": 0.1734,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 12.447,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              11.966
+            ],
+            [
+              3.670833,
+              11.966
+            ],
+            [
+              3.670833,
+              12.928
+            ],
+            [
+              2.67,
+              12.928
+            ],
+            [
+              2.67,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c001",
+        "mean": 2.0771,
+        "min": 1.5217,
+        "max": 2.725,
+        "stddev": 0.2243,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 12.447,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              11.966
+            ],
+            [
+              4.671667,
+              11.966
+            ],
+            [
+              4.671667,
+              12.928
+            ],
+            [
+              3.670833,
+              12.928
+            ],
+            [
+              3.670833,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c002",
+        "mean": 2.1126,
+        "min": 1.7457,
+        "max": 2.6082,
+        "stddev": 0.1892,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 12.447,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              11.966
+            ],
+            [
+              5.6725,
+              11.966
+            ],
+            [
+              5.6725,
+              12.928
+            ],
+            [
+              4.671667,
+              12.928
+            ],
+            [
+              4.671667,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c003",
+        "mean": 2.3668,
+        "min": 1.7969,
+        "max": 3.0467,
+        "stddev": 0.2731,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 12.447,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              11.966
+            ],
+            [
+              6.673333,
+              11.966
+            ],
+            [
+              6.673333,
+              12.928
+            ],
+            [
+              5.6725,
+              12.928
+            ],
+            [
+              5.6725,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c004",
+        "mean": 2.4683,
+        "min": 1.9519,
+        "max": 3.0467,
+        "stddev": 0.1753,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 12.447,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              11.966
+            ],
+            [
+              7.674167,
+              11.966
+            ],
+            [
+              7.674167,
+              12.928
+            ],
+            [
+              6.673333,
+              12.928
+            ],
+            [
+              6.673333,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c005",
+        "mean": 2.3766,
+        "min": 1.8723,
+        "max": 2.9324,
+        "stddev": 0.2587,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 12.447,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              11.966
+            ],
+            [
+              8.675,
+              11.966
+            ],
+            [
+              8.675,
+              12.928
+            ],
+            [
+              7.674167,
+              12.928
+            ],
+            [
+              7.674167,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c006",
+        "mean": 1.9629,
+        "min": 1.3718,
+        "max": 2.718,
+        "stddev": 0.2303,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 12.447,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              11.966
+            ],
+            [
+              9.675833,
+              11.966
+            ],
+            [
+              9.675833,
+              12.928
+            ],
+            [
+              8.675,
+              12.928
+            ],
+            [
+              8.675,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c007",
+        "mean": 1.847,
+        "min": 1.4344,
+        "max": 2.4054,
+        "stddev": 0.1967,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 12.447,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              11.966
+            ],
+            [
+              10.676667,
+              11.966
+            ],
+            [
+              10.676667,
+              12.928
+            ],
+            [
+              9.675833,
+              12.928
+            ],
+            [
+              9.675833,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c008",
+        "mean": 1.6811,
+        "min": 1.3706,
+        "max": 2.2705,
+        "stddev": 0.1987,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 12.447,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              11.966
+            ],
+            [
+              11.6775,
+              11.966
+            ],
+            [
+              11.6775,
+              12.928
+            ],
+            [
+              10.676667,
+              12.928
+            ],
+            [
+              10.676667,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c009",
+        "mean": 1.9102,
+        "min": 1.4593,
+        "max": 2.2996,
+        "stddev": 0.2391,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 12.447,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              11.966
+            ],
+            [
+              12.678333,
+              11.966
+            ],
+            [
+              12.678333,
+              12.928
+            ],
+            [
+              11.6775,
+              12.928
+            ],
+            [
+              11.6775,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c010",
+        "mean": 1.9145,
+        "min": 1.4553,
+        "max": 2.3095,
+        "stddev": 0.2078,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 12.447,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              11.966
+            ],
+            [
+              13.679167,
+              11.966
+            ],
+            [
+              13.679167,
+              12.928
+            ],
+            [
+              12.678333,
+              12.928
+            ],
+            [
+              12.678333,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c011",
+        "mean": 1.7857,
+        "min": 0.9862,
+        "max": 2.1843,
+        "stddev": 0.3199,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 12.447,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              11.966
+            ],
+            [
+              14.68,
+              11.966
+            ],
+            [
+              14.68,
+              12.928
+            ],
+            [
+              13.679167,
+              12.928
+            ],
+            [
+              13.679167,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c000",
+        "mean": 1.5218,
+        "min": 1.1586,
+        "max": 1.9346,
+        "stddev": 0.1924,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 13.409,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              12.928
+            ],
+            [
+              3.670833,
+              12.928
+            ],
+            [
+              3.670833,
+              13.89
+            ],
+            [
+              2.67,
+              13.89
+            ],
+            [
+              2.67,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c001",
+        "mean": 1.5739,
+        "min": 1.2545,
+        "max": 1.87,
+        "stddev": 0.1439,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 13.409,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              12.928
+            ],
+            [
+              4.671667,
+              12.928
+            ],
+            [
+              4.671667,
+              13.89
+            ],
+            [
+              3.670833,
+              13.89
+            ],
+            [
+              3.670833,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c002",
+        "mean": 1.7542,
+        "min": 1.3943,
+        "max": 2.3802,
+        "stddev": 0.1473,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 13.409,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              12.928
+            ],
+            [
+              5.6725,
+              12.928
+            ],
+            [
+              5.6725,
+              13.89
+            ],
+            [
+              4.671667,
+              13.89
+            ],
+            [
+              4.671667,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c003",
+        "mean": 1.6415,
+        "min": 1.2908,
+        "max": 2.0815,
+        "stddev": 0.1884,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 13.409,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              12.928
+            ],
+            [
+              6.673333,
+              12.928
+            ],
+            [
+              6.673333,
+              13.89
+            ],
+            [
+              5.6725,
+              13.89
+            ],
+            [
+              5.6725,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c004",
+        "mean": 1.6946,
+        "min": 1.1845,
+        "max": 2.2829,
+        "stddev": 0.2873,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 13.409,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              12.928
+            ],
+            [
+              7.674167,
+              12.928
+            ],
+            [
+              7.674167,
+              13.89
+            ],
+            [
+              6.673333,
+              13.89
+            ],
+            [
+              6.673333,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c005",
+        "mean": 1.7087,
+        "min": 1.2816,
+        "max": 2.537,
+        "stddev": 0.2532,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 13.409,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              12.928
+            ],
+            [
+              8.675,
+              12.928
+            ],
+            [
+              8.675,
+              13.89
+            ],
+            [
+              7.674167,
+              13.89
+            ],
+            [
+              7.674167,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c006",
+        "mean": 1.5985,
+        "min": 1.203,
+        "max": 2.078,
+        "stddev": 0.1717,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 13.409,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              12.928
+            ],
+            [
+              9.675833,
+              12.928
+            ],
+            [
+              9.675833,
+              13.89
+            ],
+            [
+              8.675,
+              13.89
+            ],
+            [
+              8.675,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c007",
+        "mean": 1.6362,
+        "min": 1.2392,
+        "max": 1.9112,
+        "stddev": 0.125,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 13.409,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              12.928
+            ],
+            [
+              10.676667,
+              12.928
+            ],
+            [
+              10.676667,
+              13.89
+            ],
+            [
+              9.675833,
+              13.89
+            ],
+            [
+              9.675833,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c008",
+        "mean": 1.2964,
+        "min": 0.9133,
+        "max": 1.6238,
+        "stddev": 0.1954,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 13.409,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              12.928
+            ],
+            [
+              11.6775,
+              12.928
+            ],
+            [
+              11.6775,
+              13.89
+            ],
+            [
+              10.676667,
+              13.89
+            ],
+            [
+              10.676667,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c009",
+        "mean": 1.1767,
+        "min": 0.8267,
+        "max": 1.6011,
+        "stddev": 0.1827,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 13.409,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              12.928
+            ],
+            [
+              12.678333,
+              12.928
+            ],
+            [
+              12.678333,
+              13.89
+            ],
+            [
+              11.6775,
+              13.89
+            ],
+            [
+              11.6775,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c010",
+        "mean": 1.1697,
+        "min": 0.7967,
+        "max": 1.652,
+        "stddev": 0.224,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 13.409,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              12.928
+            ],
+            [
+              13.679167,
+              12.928
+            ],
+            [
+              13.679167,
+              13.89
+            ],
+            [
+              12.678333,
+              13.89
+            ],
+            [
+              12.678333,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c011",
+        "mean": 1.005,
+        "min": 0.7967,
+        "max": 1.4553,
+        "stddev": 0.1369,
+        "pixel_count": 420,
+        "units": "mm/day",
+        "dataset": "chirps_precip_daily",
+        "band": "precipitation",
+        "latitude": 13.409,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              12.928
+            ],
+            [
+              14.68,
+              12.928
+            ],
+            [
+              14.68,
+              13.89
+            ],
+            [
+              13.679167,
+              13.89
+            ],
+            [
+              13.679167,
+              12.928
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "metadata": {
+    "dataset": "UCSB-CHG/CHIRPS/DAILY",
+    "band": "precipitation",
+    "units": "mm/day",
+    "grid_cells": 116,
+    "snapshot": "overall",
+    "period": "2021-01-01..2025-09-30",
+    "note": "Polygon values are area means of valid pixels within each cell at the product's native resolution; they are not resampled rasters."
+  }
+}
